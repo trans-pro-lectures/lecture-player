@@ -1,0 +1,25 @@
+{
+  "name": "PDF Viewer",
+  "short_name": "PDF Viewer",
+  "description": "Read, highlight and write on any PDF, and save a copy with your notes.",
+  "id": "./pdf_viewer.html",
+  "start_url": "./pdf_viewer.html",
+  "scope": "./pdf_viewer.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1f7a78",
+  "icons": [
+    { "src": "viewer-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "viewer-icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "viewer-icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./pdf_viewer.html?share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "files": [{ "name": "pdf", "accept": ["application/pdf", ".pdf"] }] }
+  },
+  "file_handlers": [
+    { "action": "./pdf_viewer.html", "accept": { "application/pdf": [".pdf"] } }
+  ]
+}
