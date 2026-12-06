@@ -525,6 +525,7 @@ async function showPage(p) {
       state.restoreTop = null;
     } else if (p !== state.drawnPage) {
       box.scrollTop = 0;                       // a new page starts at its top
+      box.scrollLeft = 0;                      // ...and, zoomed in, at its left edge
     }
     const turned = p !== state.drawnPage;
     state.drawnPage = p;
@@ -589,18 +590,22 @@ window.addEventListener("resize", redraw);
 
 // ------------------------------------------------------------ swipe to turn the page
 // A quick sideways swipe of one finger turns the page - in Read only (a tool
-// draws with the finger), not on a note (that drags it), and not while the page
-// is zoomed wider than the screen (then the finger moves the page).
+// draws with the finger), not on a note (that drags it).
 // The page follows the finger, then slides out slowly and the next one slides in.
 let swipe = null, sliding = false;
 const SLIDE_MS = 380;                          // "a little slow": raise for slower
 const wrapEl = () => $("pagewrap");
 const canTurn = dir => state.pdf && state.page + dir >= 1 && state.page + dir <= state.pdf.numPages;
+// Zoomed in, the finger first moves the page sideways; once the page's edge is
+// on screen, the next swipe that way turns the page (as PDF readers do).
 $("pagebox").addEventListener("touchstart", e => {
-  // zoom, not scrollWidth: a desktop scrollbar leaves a fitted page a few pixels too wide
-  swipe = (e.touches.length === 1 && tool === "read" && !sliding && !e.target.closest(".ann, .handle") && zoom <= 1)
-    ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now(), lock: null, dx: 0 } : null;
+  const box = $("pagebox");
+  swipe = (e.touches.length === 1 && tool === "read" && !sliding && !e.target.closest(".ann, .handle"))
+    ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now(), lock: null, dx: 0,
+        sl: box.scrollLeft, maxL: box.scrollWidth - box.clientWidth } : null;
 }, { passive: true });
+// zoom, not scrollWidth alone: a desktop scrollbar leaves a fitted page a few pixels too wide
+const atEdge = (s, dir) => zoom <= 1 || (dir > 0 ? s.sl >= s.maxL - 2 : s.sl <= 2);
 $("pagebox").addEventListener("touchmove", e => {
   if (!swipe) return;
   if (e.touches.length > 1) { snapBack(); swipe = null; return; }
@@ -608,6 +613,7 @@ $("pagebox").addEventListener("touchmove", e => {
   if (!swipe.lock && Math.hypot(dx, dy) > 10) swipe.lock = Math.abs(dx) > Math.abs(dy) ? "h" : "v";
   if (swipe.lock === "v") { swipe = null; return; }          // reading down the page
   if (swipe.lock !== "h") return;
+  if (!atEdge(swipe, dx < 0 ? 1 : -1)) { swipe = null; return; }   // the browser moves the zoomed page
   e.preventDefault();
   // past the first or last page it only gives a little
   swipe.dx = canTurn(dx < 0 ? 1 : -1) ? dx : dx / 4;
@@ -684,8 +690,7 @@ document.addEventListener("keydown", e => {
   if (e.key.toLowerCase() === "f" && !e.ctrlKey && !e.metaKey && !e.altKey) setFull(!document.body.classList.contains("full"));
 });
 // A tap (no drag) on the page, on nothing added, in Read:
-//   right third -> next page, left third -> previous (a finger only, not the
-//   mouse, and not while zoomed in: there the finger reads around the page);
+//   right third -> next page, left third -> previous (a finger only, not the mouse);
 //   middle third in full screen -> the buttons shown or hidden.
 let tap = null;
 $("pagebox").addEventListener("pointerdown", e => { tap = { x: e.clientX, y: e.clientY, t: Date.now() }; });
@@ -698,7 +703,7 @@ $("pagebox").addEventListener("pointerup", e => {
   const r = $("pagebox").getBoundingClientRect();
   const side = e.clientX > r.right - r.width / 3 ? 1 : e.clientX < r.left + r.width / 3 ? -1 : 0;
   if (side) {
-    if (e.pointerType !== "mouse" && zoom <= 1) slideTurn(side);
+    if (e.pointerType !== "mouse") slideTurn(side);
     return;
   }
   if (!document.body.classList.contains("full")) return;
