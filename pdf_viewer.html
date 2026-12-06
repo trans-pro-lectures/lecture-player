@@ -175,6 +175,24 @@
   #start[hidden] { display: none; }
   /* two fingers zoom the book (the script), never the whole page with its bars */
   #pagebox { touch-action: pan-x pan-y; }
+  /* a highlight over several lines: only its line boxes take a finger, so a tap
+     on the page's side beside it still turns the page */
+  .ann.hl.lines { background: none !important; pointer-events: none; }
+  .ann.hl.lines .hlr { position: absolute; pointer-events: auto; }
+  .ann.hl.lines .del { pointer-events: auto; }
+  /* the floating highlighter */
+  #hlFab { position: fixed; right: 16px; bottom: 16px; z-index: 5; width: 54px; height: 54px; padding: 0;
+           border-radius: 50%; font-size: 24px; line-height: 50px; border: 2px solid var(--line);
+           background: var(--panel); box-shadow: 0 2px 8px rgba(0,0,0,.3); opacity: .85; touch-action: none; }
+  #hlFab.on { background: var(--accent); border-color: var(--accent); opacity: 1; }
+  #hlFab .dot { position: absolute; right: 3px; bottom: 3px; width: 14px; height: 14px; border-radius: 50%;
+                border: 2px solid #fff; }
+  #hlColors { position: fixed; right: 12px; bottom: 80px; z-index: 6; display: flex; gap: 10px; padding: 10px;
+              background: var(--panel); border: 1px solid var(--line); border-radius: 30px;
+              box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+  #hlColors[hidden] { display: none; }
+  #hlColors button { width: 36px; height: 36px; border-radius: 50%; padding: 0; border: 2px solid var(--line); }
+  #hlColors button.on { outline: 3px solid var(--accent); outline-offset: 2px; }
   .ann.ghost.snip { outline: 2px dashed var(--accent); background: rgba(31, 122, 120, .08); }
   dialog#snipDlg { padding: 14px; border: 1px solid var(--line); border-radius: 10px;
                    background: var(--panel); color: var(--ink); text-align: center; }
@@ -266,6 +284,8 @@
     <div id="props" hidden></div>
     <div id="pagebox"><div id="pagewrap"><canvas id="canvas"></canvas><div id="layer" class="reading"></div><div id="links"></div></div></div>
   </div>
+  <button id="hlFab" title="Highlighter on / off - hold for the colour">🖍<span class="dot"></span></button>
+  <div id="hlColors" hidden></div>
 </section>
 
 <!-- only when the browser would not open the share menu by itself -->
@@ -444,6 +464,7 @@ async function openPdf(file, handle) {
   $("hdr").textContent = file.name.replace(/\.pdf$/i, "");
   document.title = $("hdr").textContent + " - PDF Viewer";
   loadNotes();
+  layouts.clear();
   setTool("read");
   const pos = savedPos();
   zoom = (pos && pos.zoom) || 1;
@@ -530,6 +551,7 @@ async function showPage(p) {
     const turned = p !== state.drawnPage;
     state.drawnPage = p;
     drawNotes();
+    loadLayout(p);                             // where the lines are, for the highlighter
     if (turned) savePos();
   } finally {
     state.rendering = false;
@@ -539,6 +561,110 @@ async function showPage(p) {
     }
   }
 }
+
+// ------------------------------------------------------------ the lines of text, for the highlighter
+// From the PDF's own text: each line cut into segments (a wide gap = another
+// column), each segment its words with their x, all as fractions of the page.
+// A drag with the highlighter goes from the word under the finger to the word
+// where it ends, whole lines between - the finger need not be exact. A page
+// with no text (a scan) keeps the plain rectangle.
+const layouts = new Map();                     // page -> segments, once read
+const layoutLoading = new Set();
+async function loadLayout(p) {
+  if (layouts.has(p) || layoutLoading.has(p) || !state.pdf) return;
+  layoutLoading.add(p);
+  const pdf = state.pdf;
+  try {
+    const page = await pdf.getPage(p);
+    const vp = page.getViewport({ scale: 1 });
+    const tc = await page.getTextContent();
+    const items = [];
+    for (const it of tc.items) {
+      if (!it.str || !it.str.trim()) continue;
+      const tx = pdfjsLib.Util.transform(vp.transform, it.transform);
+      const fh = Math.hypot(tx[2], tx[3]);
+      if (!fh || Math.abs(tx[1]) > Math.abs(tx[0]) * 0.1) continue;   // empty or turned text
+      const x0 = tx[4], x1 = tx[4] + it.width * vp.scale;
+      items.push({ x0, x1, top: tx[5] - fh * 0.85, bot: tx[5] + fh * 0.22, h: fh, str: it.str });
+    }
+    items.sort((a, b) => (a.top + a.bot) - (b.top + b.bot) || a.x0 - b.x0);
+    const lines = [];
+    for (const it of items) {
+      const cy = (it.top + it.bot) / 2;
+      let ln = null;
+      for (let i = lines.length - 1; i >= Math.max(0, lines.length - 4); i--)
+        if (Math.abs(lines[i].cy - cy) < Math.min(lines[i].h, it.h) * 0.5) { ln = lines[i]; break; }
+      if (!ln) { ln = { cy, h: it.h, items: [] }; lines.push(ln); }
+      ln.items.push(it);
+    }
+    const segs = [];
+    for (const ln of lines) {
+      ln.items.sort((a, b) => a.x0 - b.x0);
+      let seg = null;
+      for (const it of ln.items) {
+        if (!seg || it.x0 - seg.x1 > 2.5 * ln.h) { seg = { x0: it.x0, x1: it.x1, top: it.top, bot: it.bot, words: [] }; segs.push(seg); }
+        seg.x1 = Math.max(seg.x1, it.x1); seg.top = Math.min(seg.top, it.top); seg.bot = Math.max(seg.bot, it.bot);
+        const cw = (it.x1 - it.x0) / it.str.length;
+        let i = 0;
+        for (const tok of it.str.split(/(\s+)/)) {
+          if (tok.trim()) seg.words.push({ x0: it.x0 + i * cw, x1: it.x0 + (i + tok.length) * cw, t: tok });
+          i += tok.length;
+        }
+      }
+    }
+    const W = vp.width, H = vp.height;
+    for (const s of segs) {
+      s.x0 /= W; s.x1 /= W; s.top /= H; s.bot /= H;
+      for (const w of s.words) { w.x0 /= W; w.x1 /= W; }
+    }
+    if (state.pdf === pdf) layouts.set(p, segs);
+  } catch (err) {
+    console.warn("PDF Viewer: could not read the lines of page " + p + " - the highlighter draws rectangles there -", err);
+  } finally { layoutLoading.delete(p); }
+}
+
+function nearestSeg(segs, x, y) {
+  let best = null;
+  for (const s of segs) {
+    const dy = y < s.top ? s.top - y : y > s.bot ? y - s.bot : 0;
+    const dx = x < s.x0 ? s.x0 - x : x > s.x1 ? x - s.x1 : 0;
+    const d = dy * 2 + dx;
+    if (!best || d < best.d) best = { seg: s, d };
+  }
+  return best;
+}
+
+// from the word at (xa, ya) to the word at (xb, yb), either way round
+function snapRange(segs, xa, ya, xb, yb) {
+  let a = nearestSeg(segs, xa, ya).seg, b = nearestSeg(segs, xb, yb).seg;
+  let ia = segs.indexOf(a), ib = segs.indexOf(b);
+  const startWord = (s, x) => { const i = s.words.findIndex(w => w.x1 >= x); return i < 0 ? s.words.length - 1 : i; };
+  const endWord = (s, x) => { for (let i = s.words.length - 1; i >= 0; i--) if (s.words[i].x0 <= x) return i; return 0; };
+  let wa = startWord(a, xa), wb = endWord(b, xb);
+  if (ib < ia || (ib === ia && wb < wa)) {     // dragged backwards
+    [a, b, ia, ib] = [b, a, ib, ia];
+    wa = startWord(a, xb); wb = endWord(b, xa);
+    if (ia === ib && wb < wa) [wa, wb] = [wb, wa];
+  }
+  // only this column: segments beside it (another column) are left out
+  const colL = Math.min(a.x0, b.x0), colR = Math.max(a.x1, b.x1);
+  const rects = [], words = [];
+  for (let i = ia; i <= ib; i++) {
+    const s = segs[i];
+    if (i !== ia && i !== ib && (s.x1 < colL || s.x0 > colR)) continue;
+    const from = i === ia ? wa : 0, to = i === ib ? wb : s.words.length - 1;
+    if (to < from) continue;
+    const x0 = s.words[from].x0, x1 = s.words[to].x1;
+    rects.push([x0, s.top, x1 - x0, s.bot - s.top]);
+    words.push(s.words.slice(from, to + 1).map(w => w.t).join(" "));
+  }
+  return { rects, text: words.join(" ") };
+}
+
+// a highlight's boxes in page fractions: one, or one per line (rects are
+// fractions of the highlight's own box, so moving and resizing carry them)
+const hlBoxes = a => a.rects ? a.rects.map(r => [a.x + r[0] * a.w, a.y + r[1] * a.h, r[2] * a.w, r[3] * a.h])
+                             : [[a.x, a.y, a.w, a.h]];
 
 // The PDF's own links laid over the page: a place in the file turns to it,
 // anything else opens in a new tab.
@@ -711,6 +837,50 @@ $("pagebox").addEventListener("pointerup", e => {
   redraw();
 });
 
+// ------------------------------------------------------------ the floating highlighter
+// Always on screen (full screen too), without opening the tools: a tap turns
+// the highlighter on or off; holding it shows the four colours.
+function paintFab() {
+  $("hlFab").classList.toggle("on", tool === "hl");
+  $("hlFab").querySelector(".dot").style.background = HL[defaults.hl] || HL.yellow;
+}
+let fabHold = null, fabLong = false;
+$("hlFab").addEventListener("pointerdown", e => {
+  e.preventDefault();
+  fabLong = false;
+  fabHold = setTimeout(() => { fabLong = true; showHlColors(); }, 450);
+});
+$("hlFab").addEventListener("pointerup", () => {
+  clearTimeout(fabHold);
+  if (fabLong) return;                         // the hold opened the colours
+  $("hlColors").hidden = true;
+  setTool(tool === "hl" ? "read" : "hl");
+});
+$("hlFab").addEventListener("pointerleave", () => clearTimeout(fabHold));
+$("hlFab").addEventListener("contextmenu", e => e.preventDefault());
+function showHlColors() {
+  const box = $("hlColors");
+  box.innerHTML = "";
+  for (const [name, css] of Object.entries(HL)) {
+    const b = document.createElement("button");
+    b.style.background = css;
+    b.title = name;
+    if (defaults.hl === name) b.classList.add("on");
+    b.addEventListener("click", () => {
+      defaults.hl = name;
+      remember("viewer.defaults", JSON.stringify(defaults));
+      box.hidden = true;
+      setTool("hl");
+    });
+    box.appendChild(b);
+  }
+  box.hidden = false;
+}
+// a tap anywhere else closes the colours
+document.addEventListener("pointerdown", e => {
+  if (!$("hlColors").hidden && !e.target.closest("#hlColors, #hlFab")) $("hlColors").hidden = true;
+}, true);
+
 // ------------------------------------------------------------ pinch to zoom
 // Two fingers in Read: the page is stretched live (a CSS scale around the point
 // between the fingers), then drawn again sharp at the new zoom, that point kept
@@ -794,7 +964,7 @@ async function makeSnip(box) {
       if (a.type === "hl" || a.type === "rect") {
         if (a.type === "hl") { g.globalAlpha = .38; g.globalCompositeOperation = "multiply"; }
         g.fillStyle = a.type === "hl" ? (HL[a.color] || HL.yellow) : "#fff";
-        g.fillRect(a.x * Wp, a.y * Hp, a.w * Wp, a.h * Hp);
+        for (const [bx, by, bw, bh] of hlBoxes(a)) g.fillRect(bx * Wp, by * Hp, bw * Wp, bh * Hp);
       } else if (a.type === "pen") {
         g.strokeStyle = a.color; g.lineWidth = a.sw * Wp; g.lineCap = g.lineJoin = "round";
         g.stroke(new Path2D(penPath(a.pts, a.w * Wp, a.h * Hp, a.x * Wp, a.y * Hp)));
@@ -978,6 +1148,7 @@ function setTool(t) {
   $("layer").classList.toggle("reading", t === "read");
   $("saveState").textContent = "";
   drawNotes();
+  paintFab();
 }
 document.querySelectorAll("button.tool").forEach(b => b.addEventListener("click", () => setTool(b.dataset.tool)));
 
@@ -1030,7 +1201,19 @@ function noteEl(a, W, H) {
     el.appendChild(svg);
   } else {
     boxStyle(el, a);
-    if (a.type === "hl") el.style.background = hexA(HL[a.color] || HL.yellow, .38);
+    if (a.type === "hl") {
+      const bg = hexA(HL[a.color] || HL.yellow, .38);
+      if (a.rects) {                           // one box per line, inside the highlight's box
+        el.classList.add("lines");
+        for (const q of a.rects) {
+          const d = document.createElement("div");
+          d.className = "hlr";
+          Object.assign(d.style, { left: q[0] * 100 + "%", top: q[1] * 100 + "%",
+                                   width: q[2] * 100 + "%", height: q[3] * 100 + "%", background: bg });
+          el.appendChild(d);
+        }
+      } else el.style.background = bg;
+    }
     if (a.type === "pen") {
       const svg = svgEl("svg", { viewBox: "0 0 1000 1000", preserveAspectRatio: "none" });
       svg.appendChild(svgEl("path", { d: penPath(a.pts, 1000, 1000, 0, 0), stroke: a.color,
@@ -1231,8 +1414,40 @@ $("layer").addEventListener("pointerdown", e => {
   if (tool === "text" || tool === "tnote") { addTextNote(tool, x0, y0); return; }
   layer.setPointerCapture(e.pointerId);
   const W = r.width, H = r.height;
+  // a tap (no drag) is not a drawing: see onpointerup
+  const t0 = Date.now();
+  let far = false;
+  const track = ev => { if (Math.hypot(ev.clientX - e.clientX, ev.clientY - e.clientY) > 8) far = true; };
+  layer.addEventListener("pointermove", track);
   let finish;
-  if (tool === "hl" || tool === "rect" || tool === "snip") {
+  const segs = tool === "hl" ? layouts.get(state.page) : null;
+  const near = segs && segs.length ? nearestSeg(segs, x0, y0) : null;
+  if (near && near.d < 0.03) {                 // highlight snapped to the lines of text
+    const ghosts = document.createElement("div");
+    layer.appendChild(ghosts);
+    let sel = null;
+    layer.onpointermove = ev => {
+      const [x1, y1] = at(ev);
+      sel = snapRange(segs, x0, y0, x1, y1);
+      ghosts.innerHTML = "";
+      for (const [gx, gy, gw, gh] of sel.rects) {
+        const g = document.createElement("div");
+        g.className = "ann ghost hl";
+        g.style.background = hexA(HL[defaults.hl], .38);
+        boxStyle(g, { x: gx, y: gy, w: gw, h: gh, type: "hl" });
+        ghosts.appendChild(g);
+      }
+    };
+    finish = () => {
+      ghosts.remove();
+      if (!sel || !sel.rects.length) return;
+      const x = Math.min(...sel.rects.map(q => q[0])), y = Math.min(...sel.rects.map(q => q[1]));
+      const w = Math.max(...sel.rects.map(q => q[0] + q[2])) - x, h = Math.max(...sel.rects.map(q => q[1] + q[3])) - y;
+      const f = v => +v.toFixed(5);
+      return { type: "hl", x, y, w, h, color: defaults.hl, text: sel.text,
+               rects: sel.rects.map(q => [f((q[0] - x) / w), f((q[1] - y) / h), f(q[2] / w), f(q[3] / h)]) };
+    };
+  } else if (tool === "hl" || tool === "rect" || tool === "snip") {
     const ghost = document.createElement("div");
     ghost.className = "ann ghost " + tool;
     if (tool === "hl") ghost.style.background = hexA(HL[defaults.hl], .38);
@@ -1292,8 +1507,20 @@ $("layer").addEventListener("pointerdown", e => {
                pts: pts.map(p => [+((p[0] - x) / w).toFixed(4), +((p[1] - y) / h).toFixed(4)]) };
     };
   }
-  layer.onpointerup = () => {
+  layer.onpointerup = ev => {
     layer.onpointermove = layer.onpointerup = null;
+    layer.removeEventListener("pointermove", track);
+    ev.stopPropagation();                      // Read's own tap rules must not see a drawing gesture
+    if (!far && Date.now() - t0 < 500) {
+      // a tap: on a side (a finger) turns the page, the tool kept for the next
+      // page; anywhere else back to Read
+      finish();                                // only clears what was drawn
+      const pb = $("pagebox").getBoundingClientRect();
+      const side = ev.clientX > pb.right - pb.width / 3 ? 1 : ev.clientX < pb.left + pb.width / 3 ? -1 : 0;
+      if (side && ev.pointerType !== "mouse") slideTurn(side);
+      else setTool("read");
+      return;
+    }
     const item = finish();
     if (!item) return;
     snapshot();
@@ -1325,6 +1552,7 @@ document.addEventListener("keydown", e => {
 
 // ---- the style bar: the selected item's look, or what the current tool will make
 function renderStyleBar() {
+  paintFab();                                  // a colour picked in the style bar shows on the floating button
   const bar = $("props");
   const sel = byId(selectedId);
   const kind = sel ? sel.type : (tool !== "read" && tool !== "snip" ? tool : null);
@@ -1483,11 +1711,13 @@ async function exportPdf() {
       if (!pg) continue;
       const { width: W, height: H } = pg.getSize();
       if (a.type === "hl" || a.type === "rect") {
-        const h = a.h * H;
-        pg.drawRectangle({ x: a.x * W, y: H - a.y * H - h, width: a.w * W, height: h,
-          color: a.type === "hl" ? rgbOf(HL[a.color] || HL.yellow) : rgb(1, 1, 1),
-          opacity: a.type === "hl" ? 0.38 : 1,
-          blendMode: a.type === "hl" ? BlendMode.Multiply : BlendMode.Normal });
+        for (const [bx, by, bw, bh] of hlBoxes(a)) {
+          const h = bh * H;
+          pg.drawRectangle({ x: bx * W, y: H - by * H - h, width: bw * W, height: h,
+            color: a.type === "hl" ? rgbOf(HL[a.color] || HL.yellow) : rgb(1, 1, 1),
+            opacity: a.type === "hl" ? 0.38 : 1,
+            blendMode: a.type === "hl" ? BlendMode.Multiply : BlendMode.Normal });
+        }
         continue;
       }
       if (a.type === "pen") {
@@ -1643,6 +1873,7 @@ if ("launchQueue" in window) {
   });
 }
 
+paintFab();
 showRecent();
 openShared();
 </script>
