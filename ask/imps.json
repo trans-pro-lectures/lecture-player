@@ -597,9 +597,9 @@
  },
  "2.07.2": {
   "l": "Implant spot cases — Hip arthroplasty",
-  "t": "Why use ceramic, and what are its drawbacks?",
+  "t": "Advantages and disadvantages of ceramic bearings?",
   "cut": false,
-  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L04 Prof Khaled Fawzy, slide (manufacturer render). Diagnosis: Ceramic-on-ceramic bearing: pink alumina matrix composite (fourth-generation ceramic) head and liner in a porous shell, with a metal sleeve.\n\nWhy use ceramic, and what are its drawbacks?\nAdvantages: very low wear, small bioinert particles with no tissue response, less osteolysis and aseptic loosening, hydrophilic (better lubrication), scratch-resistant (resists third-body wear) - recommended in young adults. Drawbacks: squeaking (up to 30% in some reports), fracture (rare now, more with cup retroversion), stripe wear, not forgiving (learning curve), very expensive. (source: (Prof Mahmoud Fahmy), course 07 L03)"
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L04 Prof Khaled Fawzy, slide (manufacturer render). Diagnosis: Ceramic-on-ceramic bearing: pink alumina matrix composite (fourth-generation ceramic) head and liner in a porous shell, with a metal sleeve.\n\nAdvantages and disadvantages of ceramic bearings?\nAdvantages: very low wear, small bioinert particles with no tissue response, less osteolysis and aseptic loosening, hydrophilic (better lubrication), scratch-resistant (resists third-body wear) - recommended in young adults. Drawbacks: squeaking (up to 30% in some reports), fracture (rare now, more with cup retroversion), stripe wear, not forgiving (learning curve), very expensive. (source: (Prof Mahmoud Fahmy), course 07 L03)"
  },
  "2.07.3": {
   "l": "Implant spot cases — Hip arthroplasty",
@@ -616,7 +616,7 @@
  "2.07": {
   "l": "Implant spot cases — Hip arthroplasty",
   "t": "Ceramic-on-ceramic bearing: pink alumina matrix composite (fourth-generation ceramic) head and liner in a porous shell, with a metal sleeve",
-  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L04 Prof Khaled Fawzy, slide (manufacturer render). Diagnosis: Ceramic-on-ceramic bearing: pink alumina matrix composite (fourth-generation ceramic) head and liner in a porous shell, with a metal sleeve.\n\n\n\n### Q1. What is this?\nA ceramic-on-ceramic bearing: a ceramic head on a metal sleeve and a ceramic liner inside a porous metal shell. The pinkish colour is that of the fourth-generation ceramic - an alumina matrix composite (Prof Khaled Fawzy: BIOLOX delta) - with a very low fracture risk. (source: (Prof Khaled Fawzy), course 07 L04; (Prof Mahmoud Fahmy), course 07 L03)\n\n### Q2. Why use ceramic, and what are its drawbacks?\nAdvantages: very low wear, small bioinert particles with no tissue response, less osteolysis and aseptic loosening, hydrophilic (better lubrication), scratch-resistant (resists third-body wear) - recommended in young adults. Drawbacks: squeaking (up to 30% in some reports), fracture (rare now, more with cup retroversion), stripe wear, not forgiving (learning curve), very expensive. (source: (Prof Mahmoud Fahmy), course 07 L03)\n\n### Q3. What are the fracture rates of alumina vs delta?\nFracture of BIOLOX delta is about 1 in 100,000 compared with about 1 in 5,000 for alumina. (source: Campbell's Operative Orthopaedics 15e p 212 (PDF p 247))\n\n### Q4. What technical cautions apply to a ceramic liner?\nThe ceramic insert is fixed in the shell by a taper; no lipped or offset ceramic liners are available, and skirted heads cannot be used. Ceramic heads are vulnerable with small heads and short necks. (source: Campbell's Operative Orthopaedics 15e p 211-212 (PDF p 246-247))\n\nDOUBT: Render with no maker's label: the ceramic type is read from its pink colour (lecturer: fourth generation BIOLOX delta = pinkish); the brand itself is not shown.",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L04 Prof Khaled Fawzy, slide (manufacturer render). Diagnosis: Ceramic-on-ceramic bearing: pink alumina matrix composite (fourth-generation ceramic) head and liner in a porous shell, with a metal sleeve.\n\n\n\n### Q1. What is this?\nA ceramic-on-ceramic bearing: a ceramic head on a metal sleeve and a ceramic liner inside a porous metal shell. The pinkish colour is that of the fourth-generation ceramic - an alumina matrix composite (Prof Khaled Fawzy: BIOLOX delta) - with a very low fracture risk. (source: (Prof Khaled Fawzy), course 07 L04; (Prof Mahmoud Fahmy), course 07 L03)\n\n### Q2. Advantages and disadvantages of ceramic bearings?\nAdvantages: very low wear, small bioinert particles with no tissue response, less osteolysis and aseptic loosening, hydrophilic (better lubrication), scratch-resistant (resists third-body wear) - recommended in young adults. Drawbacks: squeaking (up to 30% in some reports), fracture (rare now, more with cup retroversion), stripe wear, not forgiving (learning curve), very expensive. (source: (Prof Mahmoud Fahmy), course 07 L03)\n\n### Q3. What are the fracture rates of alumina vs delta?\nFracture of BIOLOX delta is about 1 in 100,000 compared with about 1 in 5,000 for alumina. (source: Campbell's Operative Orthopaedics 15e p 212 (PDF p 247))\n\n### Q4. What technical cautions apply to a ceramic liner?\nThe ceramic insert is fixed in the shell by a taper; no lipped or offset ceramic liners are available, and skirted heads cannot be used. Ceramic heads are vulnerable with small heads and short necks. (source: Campbell's Operative Orthopaedics 15e p 211-212 (PDF p 246-247))\n\nDOUBT: Render with no maker's label: the ceramic type is read from its pink colour (lecturer: fourth generation BIOLOX delta = pinkish); the brand itself is not shown.",
   "cut": false,
   "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-14.jpg"
  },
@@ -1311,9 +1311,9 @@
  },
  "2.31.1": {
   "l": "Implant spot cases — Hip arthroplasty",
-  "t": "What is this drawing?",
+  "t": "What does this drawing show?",
   "cut": false,
-  "b": "Operative-committee implant case (Hip arthroplasty). Image: Drawing - Hip Arthroplasty course 07, L01 Prof Mohamed Gobba, slide 'Skirted vs Unskirted Heads' (10:50; labels masked). Diagnosis: Modular femoral heads (drawing): non-skirted head (left) versus skirted long-neck head (right).\n\nWhat is this drawing?\nTwo modular femoral heads on a taper: left - a non-skirted head; right - a skirted head, the long-neck head whose skirt extends below the head over the taper. (source: (Prof Mohamed Gobba), course 07 L01)"
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Drawing - Hip Arthroplasty course 07, L01 Prof Mohamed Gobba, slide 'Skirted vs Unskirted Heads' (10:50; labels masked). Diagnosis: Modular femoral heads (drawing): non-skirted head (left) versus skirted long-neck head (right).\n\nWhat does this drawing show?\nTwo modular femoral heads on a taper: left - a non-skirted head; right - a skirted head, the long-neck head whose skirt extends below the head over the taper. (source: (Prof Mohamed Gobba), course 07 L01)"
  },
  "2.31.2": {
   "l": "Implant spot cases — Hip arthroplasty",
@@ -1336,7 +1336,7 @@
  "2.31": {
   "l": "Implant spot cases — Hip arthroplasty",
   "t": "Modular femoral heads (drawing): non-skirted head (left) versus skirted long-neck head (right)",
-  "b": "Operative-committee implant case (Hip arthroplasty). Image: Drawing - Hip Arthroplasty course 07, L01 Prof Mohamed Gobba, slide 'Skirted vs Unskirted Heads' (10:50; labels masked). Diagnosis: Modular femoral heads (drawing): non-skirted head (left) versus skirted long-neck head (right).\n\n\n\n### Q1. What is this drawing?\nTwo modular femoral heads on a taper: left - a non-skirted head; right - a skirted head, the long-neck head whose skirt extends below the head over the taper. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q2. What is the downside of a skirted head?\nThe skirt thickens the neck diameter, so the head-neck ratio falls and range of motion before impingement falls. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q3. What determines impingement-free range?\nHead-neck ratio (larger head, thinner neck - but very thin necks fractured), a trapezoidal (flattened) neck, and cup factors: augmentation or a captive cup gain stability but lose range. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q4. When will you need a skirted head?\nWhen the stem grips well but the trial shows a need for a long neck (more length or offset). (source: (Prof Mohamed Gobba), course 07 L01)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Drawing - Hip Arthroplasty course 07, L01 Prof Mohamed Gobba, slide 'Skirted vs Unskirted Heads' (10:50; labels masked). Diagnosis: Modular femoral heads (drawing): non-skirted head (left) versus skirted long-neck head (right).\n\n\n\n### Q1. What does this drawing show?\nTwo modular femoral heads on a taper: left - a non-skirted head; right - a skirted head, the long-neck head whose skirt extends below the head over the taper. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q2. What is the downside of a skirted head?\nThe skirt thickens the neck diameter, so the head-neck ratio falls and range of motion before impingement falls. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q3. What determines impingement-free range?\nHead-neck ratio (larger head, thinner neck - but very thin necks fractured), a trapezoidal (flattened) neck, and cup factors: augmentation or a captive cup gain stability but lose range. (source: (Prof Mohamed Gobba), course 07 L01)\n\n### Q4. When will you need a skirted head?\nWhen the stem grips well but the trial shows a need for a long neck (more length or offset). (source: (Prof Mohamed Gobba), course 07 L01)",
   "cut": false,
   "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-83.jpg"
  },
@@ -1414,6 +1414,802 @@
   "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L22 Prof El Sayed Kassem, slide 'Periprosthetic Acetabular Fractures - Risk Factors' (13:13). Diagnosis: Elliptical (peripherally flared) versus hemispherical cementless cup over a spherical reamed bed.\n\n\n\n### Q1. What is this?\nA cementless acetabular shell and its profile drawing: an elliptical shell is wider at the periphery than the hemispherical shell of the same size and than the spherical reaming dimension, so it gives a peripheral (rim) press-fit. (source: (Prof El Sayed Kassem), course 07 L22; Surgery of the Hip (Berry & Lieberman) 2e p 821 (PDF p 849))\n\n### Q2. Why can it cause a periprosthetic acetabular fracture?\nRisk factors: high impaction force at insertion or reaming, revision, elliptical or threaded cup designs, under-reaming, osteoporosis, radiation, dysplasia; more with cementless cups. (source: (Prof El Sayed Kassem), course 07 L22)\n\n### Q3. Single, dual-geometry and hemi-ellipsoid cups?\nDual-geometry cups have an enlarged rim radius to increase contact, but may reduce dome contact and ingrowth; most current cups are single-geometry (easy, reproducible). The hemi-ellipsoid trabecular-metal shell grades interference from rim (2 mm) to dome (0 mm). (source: Surgery of the Hip (Berry & Lieberman) 2e p 821 (PDF p 849))",
   "cut": false,
   "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-90.jpg"
+ },
+ "2.35.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.15, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem).\n\nWhat is this?\nA cemented femoral stem (Summit stem): integral proximal polymethyl methacrylate spacers and an additional (distal) centralizer facilitate proper stem position and a uniform cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))"
+ },
+ "2.35.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is the centralizer for, and how do you size it?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.15, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem).\n\nWhat is the centralizer for, and how do you size it?\nPreformed PMMA centralizers are affixed to the distal or proximal aspects, or both, of the stem to centralize it in the canal and give a more uniform cement mantle; they bond to the new cement and are incorporated into the mantle. The distal centralizer size is set by the canal diameter from the sounds; ideally it is at least 4 mm larger than the distal end of the stem to ensure a 2-mm circumferential cement mantle. Do not leave holes meant for centralizers unfilled - entrapped air expands with the heat of polymerization and makes a void. (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235); Campbell's Operative Orthopaedics 15e p 233 (PDF p 269))"
+ },
+ "2.35.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What cement mantle do you aim for?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.15, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem).\n\nWhat cement mantle do you aim for?\nThe stem should occupy about 80% of the cross section of the canal, with an optimal cement mantle of about 4 mm proximally and 2 mm distally; neutral placement avoids thin areas of mantle that may fragment and loosen the stem. (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235))"
+ },
+ "2.35.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Cemented or cementless by femur type?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.15, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem).\n\nCemented or cementless by femur type?\nCemented: rheumatological disease, older patients, osteoporotic bone, Dorr type C, low activity. Cementless: very young patients, good bone stock, Dorr type A. Registry data: in patients older than 75 years outcomes are better with cemented femoral fixation, mainly because of a lower risk of periprosthetic fracture. (source: (Prof Sherif Khaled), course 07 L08; Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.35": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.15, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with integral proximal PMMA spacers and a distal centralizer (Summit stem).\n\n\n\n### Q1. What is this?\nA cemented femoral stem (Summit stem): integral proximal polymethyl methacrylate spacers and an additional (distal) centralizer facilitate proper stem position and a uniform cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))\n\n### Q2. What is the centralizer for, and how do you size it?\nPreformed PMMA centralizers are affixed to the distal or proximal aspects, or both, of the stem to centralize it in the canal and give a more uniform cement mantle; they bond to the new cement and are incorporated into the mantle. The distal centralizer size is set by the canal diameter from the sounds; ideally it is at least 4 mm larger than the distal end of the stem to ensure a 2-mm circumferential cement mantle. Do not leave holes meant for centralizers unfilled - entrapped air expands with the heat of polymerization and makes a void. (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235); Campbell's Operative Orthopaedics 15e p 233 (PDF p 269))\n\n### Q3. What cement mantle do you aim for?\nThe stem should occupy about 80% of the cross section of the canal, with an optimal cement mantle of about 4 mm proximally and 2 mm distally; neutral placement avoids thin areas of mantle that may fragment and loosen the stem. (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235))\n\n### Q4. Cemented or cementless by femur type?\nCemented: rheumatological disease, older patients, osteoporotic bone, Dorr type C, low activity. Cementless: very young patients, good bone stock, Dorr type A. Registry data: in patients older than 75 years outcomes are better with cemented femoral fixation, mainly because of a lower risk of periprosthetic fracture. (source: (Prof Sherif Khaled), course 07 L08; Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-91.jpg"
+ },
+ "2.36.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.17, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem).\n\nWhat is this?\nA cemented femoral stem (Spectron EF): its rounded rectangular shape and longitudinal groove improve rotational stability within the cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234); Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.36.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What design features should a cemented stem have?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.17, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem).\n\nWhat design features should a cemented stem have?\nHigh-strength superalloy (most designers favour cobalt-chrome: its higher modulus may reduce stresses in the proximal cement mantle); a broad medial and preferably broader lateral border to load the proximal mantle in compression; no sharp edges (stress risers that may start cement fracture). A collar aids in judging the depth of insertion. Noncircular shapes, grooves or a longitudinal slot improve rotational stability in the mantle. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.36.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Where does a cemented stem start to fail?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.17, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem).\n\nWhere does a cemented stem start to fail?\nMounting evidence suggests failure of cemented stems starts at the prosthesis-cement interface, with debonding and then cement fracture; surface macrotexturing can improve the bond at this interface. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.36.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Matte or polished - what goes wrong with a rough stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.17, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem).\n\nMatte or polished - what goes wrong with a rough stem?\nIf debonding occurs, a roughened or textured stem generates more debris with motion than a smooth polished one. Higher rates of loosening and bone resorption were found with a matte Exeter stem than with the identical polished stem; similar findings with the polished Charnley stem versus its matte modification. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.36": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.17, p 199 (PDF p 234). Diagnosis: Cemented femoral stem with rounded rectangular cross section and a longitudinal groove (Spectron EF stem).\n\n\n\n### Q1. What is this?\nA cemented femoral stem (Spectron EF): its rounded rectangular shape and longitudinal groove improve rotational stability within the cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234); Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))\n\n### Q2. What design features should a cemented stem have?\nHigh-strength superalloy (most designers favour cobalt-chrome: its higher modulus may reduce stresses in the proximal cement mantle); a broad medial and preferably broader lateral border to load the proximal mantle in compression; no sharp edges (stress risers that may start cement fracture). A collar aids in judging the depth of insertion. Noncircular shapes, grooves or a longitudinal slot improve rotational stability in the mantle. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))\n\n### Q3. Where does a cemented stem start to fail?\nMounting evidence suggests failure of cemented stems starts at the prosthesis-cement interface, with debonding and then cement fracture; surface macrotexturing can improve the bond at this interface. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))\n\n### Q4. Matte or polished - what goes wrong with a rough stem?\nIf debonding occurs, a roughened or textured stem generates more debris with motion than a smooth polished one. Higher rates of loosening and bone resorption were found with a matte Exeter stem than with the identical polished stem; similar findings with the polished Charnley stem versus its matte modification. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-92.jpg"
+ },
+ "2.37.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.16 A and B, p 199 (PDF p 234). Diagnosis: Femoral stems in standard (A) and enhanced (high) offset versions, proximally textured (Omnifit EON stem).\n\nWhat is this?\nOmnifit EON femoral stems: normalized proximal texturing converts shear forces to compressive forces. A, standard offset; B, enhanced offset. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))"
+ },
+ "2.37.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is femoral offset, and why restore it?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.16 A and B, p 199 (PDF p 234). Diagnosis: Femoral stems in standard (A) and enhanced (high) offset versions, proximally textured (Omnifit EON stem).\n\nWhat is femoral offset, and why restore it?\nOffset (horizontal offset) is the distance from the centre of the femoral head to a line through the axis of the distal part of the stem, primarily a function of stem design. Inadequate offset shortens the abductor moment arm and gives increased joint reaction force, limp and bone impingement, which may cause dislocation. (source: Campbell's Operative Orthopaedics 15e p 196 (PDF p 231))"
+ },
+ "2.37.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How do manufacturers make a high-offset stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.16 A and B, p 199 (PDF p 234). Diagnosis: Femoral stems in standard (A) and enhanced (high) offset versions, proximally textured (Omnifit EON stem).\n\nHow do manufacturers make a high-offset stem?\nOffset can be raised with a longer modular neck, but that also raises vertical height (over-lengthening). So stems come in standard and high offset versions: by reducing the neck-stem angle (typically to about 127 degrees) - which slightly reduces vertical height - or by attaching the neck more medially on the stem, which increases offset without changing height, so leg length is unaffected. (source: Campbell's Operative Orthopaedics 15e p 196 (PDF p 231); Campbell's Operative Orthopaedics 15e p 197 (PDF p 232))"
+ },
+ "2.37": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Femoral stems in standard (A) and enhanced (high) offset versions, proximally textured (Omnifit EON stem)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.16 A and B, p 199 (PDF p 234). Diagnosis: Femoral stems in standard (A) and enhanced (high) offset versions, proximally textured (Omnifit EON stem).\n\n\n\n### Q1. What is this?\nOmnifit EON femoral stems: normalized proximal texturing converts shear forces to compressive forces. A, standard offset; B, enhanced offset. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))\n\n### Q2. What is femoral offset, and why restore it?\nOffset (horizontal offset) is the distance from the centre of the femoral head to a line through the axis of the distal part of the stem, primarily a function of stem design. Inadequate offset shortens the abductor moment arm and gives increased joint reaction force, limp and bone impingement, which may cause dislocation. (source: Campbell's Operative Orthopaedics 15e p 196 (PDF p 231))\n\n### Q3. How do manufacturers make a high-offset stem?\nOffset can be raised with a longer modular neck, but that also raises vertical height (over-lengthening). So stems come in standard and high offset versions: by reducing the neck-stem angle (typically to about 127 degrees) - which slightly reduces vertical height - or by attaching the neck more medially on the stem, which increases offset without changing height, so leg length is unaffected. (source: Campbell's Operative Orthopaedics 15e p 196 (PDF p 231); Campbell's Operative Orthopaedics 15e p 197 (PDF p 232))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-93.jpg"
+ },
+ "2.38.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.18, p 199 (PDF p 234). Diagnosis: Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design.\n\nWhat is this?\nA collarless, polished, tapered (CPT) cemented hip stem. The design allows controlled subsidence and maintains compressive stresses within the cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))"
+ },
+ "2.38.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is the concept behind it?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.18, p 199 (PDF p 234). Diagnosis: Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design.\n\nWhat is the concept behind it?\nLing recommended a stem that is collarless, polished and tapered in two planes to allow a small amount of subsidence and keep compressive stresses in the cement mantle - a taper-slip or force-closed device. A collar on a polished stem is to be avoided because it may prevent this controlled subsidence. Registry data support a slightly lower long-term loosening rate with polished than with matte stems. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))"
+ },
+ "2.38.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Composite beam vs loaded taper?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.18, p 199 (PDF p 234). Diagnosis: Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design.\n\nComposite beam vs loaded taper?\nComposite beam: rough surface (cement interdigitates with the stem), anatomical, collar favoured, any void harmful, initial stability, not forgiving. Loaded taper: polished, straight and tapered, collar harmful, void distal to the tip is a must (inserted with a centraliser), controlled subsidence about 1 mm in the first year to secondary stability, more forgiving. Never mix the two concepts. (source: (Prof Ahmed Hazem), course 07 L06)"
+ },
+ "2.38.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What are the requirements of a loaded-taper stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.18, p 199 (PDF p 234). Diagnosis: Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design.\n\nWhat are the requirements of a loaded-taper stem?\nTapered (able to subside), polished (otherwise no subsidence), a void at the tip in the cement mantle, and insertion with a centraliser; subsidence converts compressive force into radial (hoop) force in the cement, so the construct gets tighter. (source: (Prof Ahmed Hazem), course 07 L06)"
+ },
+ "2.38": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.18, p 199 (PDF p 234). Diagnosis: Collarless, polished, tapered (CPT) cemented femoral stem - taper-slip (loaded taper, force-closed) design.\n\n\n\n### Q1. What is this?\nA collarless, polished, tapered (CPT) cemented hip stem. The design allows controlled subsidence and maintains compressive stresses within the cement mantle. (source: Campbell's Operative Orthopaedics 15e p 199 (PDF p 234))\n\n### Q2. What is the concept behind it?\nLing recommended a stem that is collarless, polished and tapered in two planes to allow a small amount of subsidence and keep compressive stresses in the cement mantle - a taper-slip or force-closed device. A collar on a polished stem is to be avoided because it may prevent this controlled subsidence. Registry data support a slightly lower long-term loosening rate with polished than with matte stems. (source: Campbell's Operative Orthopaedics 15e p 198 (PDF p 233))\n\n### Q3. Composite beam vs loaded taper?\nComposite beam: rough surface (cement interdigitates with the stem), anatomical, collar favoured, any void harmful, initial stability, not forgiving. Loaded taper: polished, straight and tapered, collar harmful, void distal to the tip is a must (inserted with a centraliser), controlled subsidence about 1 mm in the first year to secondary stability, more forgiving. Never mix the two concepts. (source: (Prof Ahmed Hazem), course 07 L06)\n\n### Q4. What are the requirements of a loaded-taper stem?\nTapered (able to subside), polished (otherwise no subsidence), a void at the tip in the cement mantle, and insertion with a centraliser; subsidence converts compressive force into radial (hoop) force in the cement, so the construct gets tighter. (source: (Prof Ahmed Hazem), course 07 L06)",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-94.jpg"
+ },
+ "2.39.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.28, p 204 (PDF p 239). Diagnosis: Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem).\n\nWhat is this?\nA cementless tapered femoral stem with a collar and hydroxyapatite coating (DePuy Actis). (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239))"
+ },
+ "2.39.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Ingrowth vs ongrowth?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.28, p 204 (PDF p 239). Diagnosis: Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem).\n\nIngrowth vs ongrowth?\nIngrowth: bone grows into a porous coating - beads or fibre mesh applied by sintering or diffusion bonding (heating can reduce the implant's fatigue strength); optimal pore size 100-400 um. Ongrowth: bone grows onto a roughened nonporous surface made by grit blasting (aluminium oxide, 3-8 um deep) or plasma spray (no heating, little loss of fatigue strength). (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235))"
+ },
+ "2.39.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is hydroxyapatite applied, and does it help?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.28, p 204 (PDF p 239). Diagnosis: Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem).\n\nHow is hydroxyapatite applied, and does it help?\nHydroxyapatite and other osteoconductive calcium phosphate coatings are applied by plasma spray, typically 50 to 155 um thick. The literature is mixed on whether HA improves outcomes, but there is no evidence it is deleterious. A stem fully coated with HA was reported to have 93.6% survival at 30 years (stem revision as end point). (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235); Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.39.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why add a collar to a cementless stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.28, p 204 (PDF p 239). Diagnosis: Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem).\n\nWhy add a collar to a cementless stem?\nIn patients 65 years or older, collared cementless stems had a nearly threefold reduction in early periprosthetic fracture risk compared with collarless stems; more manufacturers now offer collared options. (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239))"
+ },
+ "2.39": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.28, p 204 (PDF p 239). Diagnosis: Collared, tapered cementless femoral stem with hydroxyapatite coating (Actis stem).\n\n\n\n### Q1. What is this?\nA cementless tapered femoral stem with a collar and hydroxyapatite coating (DePuy Actis). (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239))\n\n### Q2. Ingrowth vs ongrowth?\nIngrowth: bone grows into a porous coating - beads or fibre mesh applied by sintering or diffusion bonding (heating can reduce the implant's fatigue strength); optimal pore size 100-400 um. Ongrowth: bone grows onto a roughened nonporous surface made by grit blasting (aluminium oxide, 3-8 um deep) or plasma spray (no heating, little loss of fatigue strength). (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235))\n\n### Q3. How is hydroxyapatite applied, and does it help?\nHydroxyapatite and other osteoconductive calcium phosphate coatings are applied by plasma spray, typically 50 to 155 um thick. The literature is mixed on whether HA improves outcomes, but there is no evidence it is deleterious. A stem fully coated with HA was reported to have 93.6% survival at 30 years (stem revision as end point). (source: Campbell's Operative Orthopaedics 15e p 200 (PDF p 235); Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))\n\n### Q4. Why add a collar to a cementless stem?\nIn patients 65 years or older, collared cementless stems had a nearly threefold reduction in early periprosthetic fracture risk compared with collarless stems; more manufacturers now offer collared options. (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-95.jpg"
+ },
+ "2.40.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.29 A and B, p 205 (PDF p 240). Diagnosis: Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem).\n\nWhat is this?\nA short hip stem (Metha) designed for less-invasive surgery, with retention of the femoral neck and metaphyseal fixation, shown with a modular neck. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.40.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is a short stem, and what are its two types?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.29 A and B, p 205 (PDF p 240). Diagnosis: Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem).\n\nWhat is a short stem, and what are its two types?\nNo accepted definition; most implants called short are 110 mm or less from the top of the prosthesis neck to the stem tip. Two categories: (1) standard neck resection - often shortened versions of standard cementless stems; (2) femoral neck sparing - often with new, unique design features. (source: Surgery of the Hip (Berry & Lieberman) 2e p 875 (PDF p 903))"
+ },
+ "2.40.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why use a short stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.29 A and B, p 205 (PDF p 240). Diagnosis: Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem).\n\nWhy use a short stem?\nBone-sparing; fits within the intact ring of the femoral neck; used most in minimally invasive anterior approaches where canal access is harder; avoids the proximal-distal mismatch of conventional stems in Dorr type A femurs; useful when proximal femoral deformity precludes a conventional stem; should retain more neck and give more physiologic proximal load transfer. (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239); Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.40.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What can go wrong?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.29 A and B, p 205 (PDF p 240). Diagnosis: Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem).\n\nWhat can go wrong?\nData are limited; technique must be more precise to avoid varus malalignment and undersizing; subsidence has been reported more commonly with some designs. With dual modular necks, neck fracture and tribocorrosion at the neck-stem taper junction have been reported, and several designs were recalled or withdrawn. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240); Campbell's Operative Orthopaedics 15e p 197 (PDF p 232))"
+ },
+ "2.40": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.29 A and B, p 205 (PDF p 240). Diagnosis: Short, neck-retaining cementless femoral stem with a modular neck (Metha short hip stem).\n\n\n\n### Q1. What is this?\nA short hip stem (Metha) designed for less-invasive surgery, with retention of the femoral neck and metaphyseal fixation, shown with a modular neck. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))\n\n### Q2. What is a short stem, and what are its two types?\nNo accepted definition; most implants called short are 110 mm or less from the top of the prosthesis neck to the stem tip. Two categories: (1) standard neck resection - often shortened versions of standard cementless stems; (2) femoral neck sparing - often with new, unique design features. (source: Surgery of the Hip (Berry & Lieberman) 2e p 875 (PDF p 903))\n\n### Q3. Why use a short stem?\nBone-sparing; fits within the intact ring of the femoral neck; used most in minimally invasive anterior approaches where canal access is harder; avoids the proximal-distal mismatch of conventional stems in Dorr type A femurs; useful when proximal femoral deformity precludes a conventional stem; should retain more neck and give more physiologic proximal load transfer. (source: Campbell's Operative Orthopaedics 15e p 204 (PDF p 239); Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))\n\n### Q4. What can go wrong?\nData are limited; technique must be more precise to avoid varus malalignment and undersizing; subsidence has been reported more commonly with some designs. With dual modular necks, neck fracture and tribocorrosion at the neck-stem taper junction have been reported, and several designs were recalled or withdrawn. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240); Campbell's Operative Orthopaedics 15e p 197 (PDF p 232))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-96.jpg"
+ },
+ "2.41.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.30, p 205 (PDF p 240). Diagnosis: Battery-powered automated impaction device for femoral broaching and implantation (Kincise).\n\nWhat is this?\nAn automated (battery-powered) impaction device for femoral preparation and implantation (Kincise). (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.41.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why was it introduced?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.30, p 205 (PDF p 240). Diagnosis: Battery-powered automated impaction device for femoral broaching and implantation (Kincise).\n\nWhy was it introduced?\nFemoral canal preparation has traditionally been done with a handheld broach and mallet, with inconsistency in force and strike vector, particularly if the surgeon becomes fatigued. Battery-powered impaction devices reduce this variability and the physical labour. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.41.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What results are reported?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.30, p 205 (PDF p 240). Diagnosis: Battery-powered automated impaction device for femoral broaching and implantation (Kincise).\n\nWhat results are reported?\nThalody et al. reported more reliable coronal alignment of the stem, shorter operative time and no intraoperative femoral fractures. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))"
+ },
+ "2.41": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Battery-powered automated impaction device for femoral broaching and implantation (Kincise)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.30, p 205 (PDF p 240). Diagnosis: Battery-powered automated impaction device for femoral broaching and implantation (Kincise).\n\n\n\n### Q1. What is this?\nAn automated (battery-powered) impaction device for femoral preparation and implantation (Kincise). (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))\n\n### Q2. Why was it introduced?\nFemoral canal preparation has traditionally been done with a handheld broach and mallet, with inconsistency in force and strike vector, particularly if the surgeon becomes fatigued. Battery-powered impaction devices reduce this variability and the physical labour. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))\n\n### Q3. What results are reported?\nThalody et al. reported more reliable coronal alignment of the stem, shorter operative time and no intraoperative femoral fractures. (source: Campbell's Operative Orthopaedics 15e p 205 (PDF p 240))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-97.jpg"
+ },
+ "2.42.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 70-4 A-D, p 875 (PDF p 903). Diagnosis: Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG).\n\nWhat is this?\nTapered cementless femoral stems that gain proximal (rotational) stability in different ways: A, rectangular shape (Zweymuller); B, antirotation lateral wedges/ridges (Taperloc); C, wedge-shaped proximal geometry (Synergy); D, anatomic fit-and-fill metaphyseal design (ABG). (source: Surgery of the Hip (Berry & Lieberman) 2e p 875 (PDF p 903))"
+ },
+ "2.42.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How does a tapered stem get fixed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 70-4 A-D, p 875 (PDF p 903). Diagnosis: Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG).\n\nHow does a tapered stem get fixed?\nIn two phases. Initial rigid fixation by three-point self-locking: the tapered stem in the femur generates hoop stresses; after stress relaxation equilibrium is reached and the axially loaded stem does not advance. The second phase is in the metaphysis and depends on a circumferential ingrowth or ongrowth surface. (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))"
+ },
+ "2.42.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Which femur suits it?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 70-4 A-D, p 875 (PDF p 903). Diagnosis: Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG).\n\nWhich femur suits it?\nThe mechanism works best in tapered medullary shapes: Dorr type A (champagne flute) and type B (funnel) femurs; less suited to type C (cylindrical). (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))"
+ },
+ "2.42.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What are the goals and advantages?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 70-4 A-D, p 875 (PDF p 903). Diagnosis: Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG).\n\nWhat are the goals and advantages?\nRigid durable fixation, no thigh pain and minimal stress shielding; tapered diaphyseal stems are associated with less thigh pain than cylindrical stems. (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))"
+ },
+ "2.42": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 70-4 A-D, p 875 (PDF p 903). Diagnosis: Tapered cementless femoral stems with different proximal rotational features: A rectangular (Zweymuller), B antirotation lateral ridges (Taperloc), C wedge (Synergy), D anatomic metaphyseal (ABG).\n\n\n\n### Q1. What is this?\nTapered cementless femoral stems that gain proximal (rotational) stability in different ways: A, rectangular shape (Zweymuller); B, antirotation lateral wedges/ridges (Taperloc); C, wedge-shaped proximal geometry (Synergy); D, anatomic fit-and-fill metaphyseal design (ABG). (source: Surgery of the Hip (Berry & Lieberman) 2e p 875 (PDF p 903))\n\n### Q2. How does a tapered stem get fixed?\nIn two phases. Initial rigid fixation by three-point self-locking: the tapered stem in the femur generates hoop stresses; after stress relaxation equilibrium is reached and the axially loaded stem does not advance. The second phase is in the metaphysis and depends on a circumferential ingrowth or ongrowth surface. (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))\n\n### Q3. Which femur suits it?\nThe mechanism works best in tapered medullary shapes: Dorr type A (champagne flute) and type B (funnel) femurs; less suited to type C (cylindrical). (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))\n\n### Q4. What are the goals and advantages?\nRigid durable fixation, no thigh pain and minimal stress shielding; tapered diaphyseal stems are associated with less thigh pain than cylindrical stems. (source: Surgery of the Hip (Berry & Lieberman) 2e p 874 (PDF p 902))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-98.jpg"
+ },
+ "2.43.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.33, p 207 (PDF p 242). Diagnosis: Trabecular metal (porous tantalum) revision acetabular shell with modular augments.\n\nWhat is this?\nA trabecular metal (porous tantalum) acetabular component with various modular augments for bony deficiencies (Zimmer). (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242))"
+ },
+ "2.43.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "When do you use augments?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.33, p 207 (PDF p 242). Diagnosis: Trabecular metal (porous tantalum) revision acetabular shell with modular augments.\n\nWhen do you use augments?\nIn a large superior segmental deficiency the acetabular recess is elliptical, not hemispherical. A cementless component with modular porous metal augments can be used instead of a large structural graft or an excessively high hemispherical component. With augments, custom acetabular components are rarely indicated. (source: Campbell's Operative Orthopaedics 15e p 209 (PDF p 244))"
+ },
+ "2.43.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is the augment fixed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.33, p 207 (PDF p 242). Diagnosis: Trabecular metal (porous tantalum) revision acetabular shell with modular augments.\n\nHow is the augment fixed?\nAugments of various sizes are screwed into the bony defects to support the cup; they are joined to the implant with bone cement. Technique: place the cup and fix it provisionally with two screws; back them out, place and provisionally screw the augment; remove it, put doughy cement at the augment-cup interface, replace it, tighten the cup screws and fix the augment definitively. (source: Campbell's Operative Orthopaedics 15e p 209 (PDF p 244); Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))"
+ },
+ "2.43.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What results?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.33, p 207 (PDF p 242). Diagnosis: Trabecular metal (porous tantalum) revision acetabular shell with modular augments.\n\nWhat results?\nTen-year survivorship of tantalum revision sockets combined with tantalum augments ranges from 92.5% to 100%; the tantalum socket may need less than 50% host bone for stability. (source: Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))"
+ },
+ "2.43": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Trabecular metal (porous tantalum) revision acetabular shell with modular augments",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.33, p 207 (PDF p 242). Diagnosis: Trabecular metal (porous tantalum) revision acetabular shell with modular augments.\n\n\n\n### Q1. What is this?\nA trabecular metal (porous tantalum) acetabular component with various modular augments for bony deficiencies (Zimmer). (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242))\n\n### Q2. When do you use augments?\nIn a large superior segmental deficiency the acetabular recess is elliptical, not hemispherical. A cementless component with modular porous metal augments can be used instead of a large structural graft or an excessively high hemispherical component. With augments, custom acetabular components are rarely indicated. (source: Campbell's Operative Orthopaedics 15e p 209 (PDF p 244))\n\n### Q3. How is the augment fixed?\nAugments of various sizes are screwed into the bony defects to support the cup; they are joined to the implant with bone cement. Technique: place the cup and fix it provisionally with two screws; back them out, place and provisionally screw the augment; remove it, put doughy cement at the augment-cup interface, replace it, tighten the cup screws and fix the augment definitively. (source: Campbell's Operative Orthopaedics 15e p 209 (PDF p 244); Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))\n\n### Q4. What results?\nTen-year survivorship of tantalum revision sockets combined with tantalum augments ranges from 92.5% to 100%; the tantalum socket may need less than 50% host bone for stability. (source: Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-99.jpg"
+ },
+ "2.44.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.35 A-D, p 208 (PDF p 243). Diagnosis: Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D).\n\nWhat is this?\nAn array of liner options for a modular acetabular system: standard flat liner (A), posterior lip without anteversion (B), 4-mm lateralized flat (C), and anteverted 20 degrees (D). (source: Campbell's Operative Orthopaedics 15e p 208 (PDF p 243))"
+ },
+ "2.44.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What does each option do?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.35 A-D, p 208 (PDF p 243). Diagnosis: Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D).\n\nWhat does each option do?\nSome liners add an elevation over part of the rim, others reorient the opening face up to 20 degrees, others lateralize the hip centre without reorienting it. Lateralization increases leg length and offset (and may increase joint reaction force) and helps most in protrusio or an over-medialized shell. They can compensate for slight shell malposition; but an elevated rim increases motion in some directions and decreases it in others, and if badly placed can cause impingement. With larger heads, elevated rim liners are used less. (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242); Campbell's Operative Orthopaedics 15e p 208 (PDF p 243))"
+ },
+ "2.44.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Modular versus monoblock - compare.",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.35 A-D, p 208 (PDF p 243). Diagnosis: Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D).\n\nModular versus monoblock - compare.\nModular: metal shell (40-75 mm) with a liner; heads 22-40 mm can be used; liner choice; but liner dissociation and backside wear (micromotion between liner and shell) - improved locking mechanisms and polished shell interiors. Monoblock components with nonmodular polyethylene were made to remove backside wear but have not proven superior to modular implants. (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242))"
+ },
+ "2.44.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What goes wrong with thin polyethylene?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.35 A-D, p 208 (PDF p 243). Diagnosis: Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D).\n\nWhat goes wrong with thin polyethylene?\nContact stresses rise sharply when the liner is under 6 mm thick; Berry reported more wear and liner fracture under 5 mm. Offset (lateralized) liners had more cup loosening at 6 years, probably from higher torsional loads. (source: Surgery of the Hip (Berry & Lieberman) 2e p 824 (PDF p 852))"
+ },
+ "2.44": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.35 A-D, p 208 (PDF p 243). Diagnosis: Modular polyethylene acetabular liner options: standard flat (A), posterior lip (B), 4-mm lateralized (C), 20-degree anteverted (D).\n\n\n\n### Q1. What is this?\nAn array of liner options for a modular acetabular system: standard flat liner (A), posterior lip without anteversion (B), 4-mm lateralized flat (C), and anteverted 20 degrees (D). (source: Campbell's Operative Orthopaedics 15e p 208 (PDF p 243))\n\n### Q2. What does each option do?\nSome liners add an elevation over part of the rim, others reorient the opening face up to 20 degrees, others lateralize the hip centre without reorienting it. Lateralization increases leg length and offset (and may increase joint reaction force) and helps most in protrusio or an over-medialized shell. They can compensate for slight shell malposition; but an elevated rim increases motion in some directions and decreases it in others, and if badly placed can cause impingement. With larger heads, elevated rim liners are used less. (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242); Campbell's Operative Orthopaedics 15e p 208 (PDF p 243))\n\n### Q3. Modular versus monoblock - compare.\nModular: metal shell (40-75 mm) with a liner; heads 22-40 mm can be used; liner choice; but liner dissociation and backside wear (micromotion between liner and shell) - improved locking mechanisms and polished shell interiors. Monoblock components with nonmodular polyethylene were made to remove backside wear but have not proven superior to modular implants. (source: Campbell's Operative Orthopaedics 15e p 207 (PDF p 242))\n\n### Q4. What goes wrong with thin polyethylene?\nContact stresses rise sharply when the liner is under 6 mm thick; Berry reported more wear and liner fracture under 5 mm. Offset (lateralized) liners had more cup loosening at 6 years, probably from higher torsional loads. (source: Surgery of the Hip (Berry & Lieberman) 2e p 824 (PDF p 852))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-100.jpg"
+ },
+ "2.45.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.39, p 210 (PDF p 245). Diagnosis: Antiprotrusio cage with iliac and ischial flanges (Contour cage).\n\nWhat is this?\nAn antiprotrusio cage (Contour): a titanium support ring fixed to the ilium and ischium with screws; alternatively the inferior fin can be impacted into the ischium without screws. (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))"
+ },
+ "2.45.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What does it do, and when is it used?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.39, p 210 (PDF p 245). Diagnosis: Antiprotrusio cage with iliac and ischial flanges (Contour cage).\n\nWhat does it do, and when is it used?\nMassive periacetabular bone loss (Paprosky 3B, AAOS III-IV) that prevents a stable hemispherical cup. Cages fix to ischium and ilium, bridge bone loss, support the cup and protect pelvic bone graft from excessive stress. Contraindicated when bone will not hold screws or with persistent infection. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1111 (PDF p 1139); Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141); Surgery of the Hip (Berry & Lieberman) 2e p 1112 (PDF p 1140))"
+ },
+ "2.45.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is it inserted?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.39, p 210 (PDF p 245). Diagnosis: Antiprotrusio cage with iliac and ischial flanges (Contour cage).\n\nHow is it inserted?\nMake a slot in the ischium for the inferior flange (25-30 degrees anteversion); graft first; insert the cage superior to inferior, inferior flange into the slot; fix with multiple 6.5-mm cancellous screws, dome screws first, then shorter iliac flange screws. An all-polyethylene cup or a modular liner (back roughened) is cemented into the cage, screw heads filled with bone wax first. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1116 (PDF p 1144); Surgery of the Hip (Berry & Lieberman) 2e p 1117 (PDF p 1145))"
+ },
+ "2.45.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What goes wrong?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.39, p 210 (PDF p 245). Diagnosis: Antiprotrusio cage with iliac and ischial flanges (Contour cage).\n\nWhat goes wrong?\nCages give no long-term biologic fixation and are prone to fracture and loosening; results are best when the device is supported superiorly by intact host bone. Porous metal implants have reduced the need for cages; a cage can be combined with a revision shell (cup-cage). (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))"
+ },
+ "2.45": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Antiprotrusio cage with iliac and ischial flanges (Contour cage)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.39, p 210 (PDF p 245). Diagnosis: Antiprotrusio cage with iliac and ischial flanges (Contour cage).\n\n\n\n### Q1. What is this?\nAn antiprotrusio cage (Contour): a titanium support ring fixed to the ilium and ischium with screws; alternatively the inferior fin can be impacted into the ischium without screws. (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))\n\n### Q2. What does it do, and when is it used?\nMassive periacetabular bone loss (Paprosky 3B, AAOS III-IV) that prevents a stable hemispherical cup. Cages fix to ischium and ilium, bridge bone loss, support the cup and protect pelvic bone graft from excessive stress. Contraindicated when bone will not hold screws or with persistent infection. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1111 (PDF p 1139); Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141); Surgery of the Hip (Berry & Lieberman) 2e p 1112 (PDF p 1140))\n\n### Q3. How is it inserted?\nMake a slot in the ischium for the inferior flange (25-30 degrees anteversion); graft first; insert the cage superior to inferior, inferior flange into the slot; fix with multiple 6.5-mm cancellous screws, dome screws first, then shorter iliac flange screws. An all-polyethylene cup or a modular liner (back roughened) is cemented into the cage, screw heads filled with bone wax first. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1116 (PDF p 1144); Surgery of the Hip (Berry & Lieberman) 2e p 1117 (PDF p 1145))\n\n### Q4. What goes wrong?\nCages give no long-term biologic fixation and are prone to fracture and loosening; results are best when the device is supported superiorly by intact host bone. Porous metal implants have reduced the need for cages; a cage can be combined with a revision shell (cup-cage). (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-101.jpg"
+ },
+ "2.46.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 92-2 A and B, p 1113 (PDF p 1141). Diagnosis: Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B).\n\nWhat is this?\nAcetabular reinforcement rings used to reconstruct large acetabular bone defects: a Mueller acetabular ring (A) and a Ganz roof ring (B). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141))"
+ },
+ "2.46.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How do these devices work?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 92-2 A and B, p 1113 (PDF p 1141). Diagnosis: Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B).\n\nHow do these devices work?\nNoncustom rings and cages gain stability by fixation to the ischium and ilium, bridge areas of bone loss, support the acetabular component and allow pelvic bone grafting protected from excessive stress; they are somewhat flexible so the surgeon can shape them. A polyethylene cup is then cemented into the ring. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141))"
+ },
+ "2.46.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why rings rather than the old reinforcing devices?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 92-2 A and B, p 1113 (PDF p 1141). Diagnosis: Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B).\n\nWhy rings rather than the old reinforcing devices?\nHistorically metal rings and wire mesh were used to reinforce cement, with poor long-term results. Newer reconstruction rings allow bone grafting behind the ring rather than relying on cement on both sides; cement only fixes an all-polyethylene cup to the ring. The ring gives immediate support and protects grafts while union occurs. (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))"
+ },
+ "2.46.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "When are they used, and what is their weakness?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 92-2 A and B, p 1113 (PDF p 1141). Diagnosis: Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B).\n\nWhen are they used, and what is their weakness?\nWhen a stable uncemented hemispherical cup cannot be achieved in severe bone loss, or when bulk allograft would support more than 50% of the cup. They give nonbiological (screw) fixation, so loosening or breakage eventually occurs. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1080 (PDF p 1108))"
+ },
+ "2.46": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 92-2 A and B, p 1113 (PDF p 1141). Diagnosis: Acetabular reinforcement rings: Mueller ring (A) and Ganz roof ring with inferior hook (B).\n\n\n\n### Q1. What is this?\nAcetabular reinforcement rings used to reconstruct large acetabular bone defects: a Mueller acetabular ring (A) and a Ganz roof ring (B). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141))\n\n### Q2. How do these devices work?\nNoncustom rings and cages gain stability by fixation to the ischium and ilium, bridge areas of bone loss, support the acetabular component and allow pelvic bone grafting protected from excessive stress; they are somewhat flexible so the surgeon can shape them. A polyethylene cup is then cemented into the ring. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1113 (PDF p 1141))\n\n### Q3. Why rings rather than the old reinforcing devices?\nHistorically metal rings and wire mesh were used to reinforce cement, with poor long-term results. Newer reconstruction rings allow bone grafting behind the ring rather than relying on cement on both sides; cement only fixes an all-polyethylene cup to the ring. The ring gives immediate support and protects grafts while union occurs. (source: Campbell's Operative Orthopaedics 15e p 210 (PDF p 245))\n\n### Q4. When are they used, and what is their weakness?\nWhen a stable uncemented hemispherical cup cannot be achieved in severe bone loss, or when bulk allograft would support more than 50% of the cup. They give nonbiological (screw) fixation, so loosening or breakage eventually occurs. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1080 (PDF p 1108))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-102.jpg"
+ },
+ "2.47.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.121, p 280 (PDF p 316) - manufacturer render on a pelvis model (no real photo found). Diagnosis: Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model).\n\nWhat is this?\nA trabecular metal acetabular revision system: cup-cage construct - a porous metal hemispherical shell with an antiprotrusio cage placed over it. (source: Campbell's Operative Orthopaedics 15e p 280 (PDF p 316))"
+ },
+ "2.47.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why combine a cup with a cage?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.121, p 280 (PDF p 316) - manufacturer render on a pelvis model (no real photo found). Diagnosis: Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model).\n\nWhy combine a cup with a cage?\nA cage alone bridges massive defects but has no biologic fixation, so all cages may loosen. In the cup-cage a jumbo porous (tantalum) revision cup gives biological fixation while the antiprotrusio cage gives temporary fixation. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1118 (PDF p 1146); Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))"
+ },
+ "2.47.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "When is it used?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.121, p 280 (PDF p 316) - manufacturer render on a pelvis model (no real photo found). Diagnosis: Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model).\n\nWhen is it used?\nMassive acetabular bone loss and chronic pelvic discontinuity with poor healing potential (e.g., previous pelvic irradiation): a tantalum socket combined with an antiprotrusio cage. Cup-cage constructs and highly porous components showed 92% survivorship. (source: Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))"
+ },
+ "2.47.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Key steps?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.121, p 280 (PDF p 316) - manufacturer render on a pelvis model (no real photo found). Diagnosis: Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model).\n\nKey steps?\nExpose and remove the failed cup and fibrous membrane; stress the inferior half to confirm discontinuity; augments as needed; reverse-ream to a hemisphere; trial; reverse-ream cancellous allograft into cavities; insert the cup and fix it with multiple screws; place the cage over the cup (inferior flange onto or into the ischium, or removed for a half-cage); unitize cage and cup with at least one dome screw through both; iliac flange screws; then trial and place the liner - a polyethylene liner is cemented into the cage. (source: Campbell's Operative Orthopaedics 15e p 318 (PDF p 354); Surgery of the Hip (Berry & Lieberman) 2e p 1119 (PDF p 1147))"
+ },
+ "2.47": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.121, p 280 (PDF p 316) - manufacturer render on a pelvis model (no real photo found). Diagnosis: Cup-cage construct: porous tantalum revision shell with an antiprotrusio cage over it (render on a pelvis model).\n\n\n\n### Q1. What is this?\nA trabecular metal acetabular revision system: cup-cage construct - a porous metal hemispherical shell with an antiprotrusio cage placed over it. (source: Campbell's Operative Orthopaedics 15e p 280 (PDF p 316))\n\n### Q2. Why combine a cup with a cage?\nA cage alone bridges massive defects but has no biologic fixation, so all cages may loosen. In the cup-cage a jumbo porous (tantalum) revision cup gives biological fixation while the antiprotrusio cage gives temporary fixation. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1118 (PDF p 1146); Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))\n\n### Q3. When is it used?\nMassive acetabular bone loss and chronic pelvic discontinuity with poor healing potential (e.g., previous pelvic irradiation): a tantalum socket combined with an antiprotrusio cage. Cup-cage constructs and highly porous components showed 92% survivorship. (source: Campbell's Operative Orthopaedics 15e p 316 (PDF p 352))\n\n### Q4. Key steps?\nExpose and remove the failed cup and fibrous membrane; stress the inferior half to confirm discontinuity; augments as needed; reverse-ream to a hemisphere; trial; reverse-ream cancellous allograft into cavities; insert the cup and fix it with multiple screws; place the cage over the cup (inferior flange onto or into the ischium, or removed for a half-cage); unitize cage and cup with at least one dome screw through both; iliac flange screws; then trial and place the liner - a polyethylene liner is cemented into the cage. (source: Campbell's Operative Orthopaedics 15e p 318 (PDF p 354); Surgery of the Hip (Berry & Lieberman) 2e p 1119 (PDF p 1147))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-103.jpg"
+ },
+ "2.48.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 65-3, p 812 (PDF p 840). Diagnosis: Acetabular rim cutter (for seating a flanged cemented polyethylene cup).\n\nWhat is this?\nAn acetabular rim cutter, used in cemented acetabular preparation (from Conroy et al., cemented Exeter THA). (source: Surgery of the Hip (Berry & Lieberman) 2e p 812 (PDF p 840))"
+ },
+ "2.48.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What does it do?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 65-3, p 812 (PDF p 840). Diagnosis: Acetabular rim cutter (for seating a flanged cemented polyethylene cup).\n\nWhat does it do?\nIt is designed for use with flanged polyethylene cups: it produces a flat rim at the periphery of the acetabulum to aid seating of the flange of the cup. This gives a seal that improves pressurization of the cement as the cup is inserted, and so the quality of the cement mantle. (source: Surgery of the Hip (Berry & Lieberman) 2e p 812 (PDF p 840); Surgery of the Hip (Berry & Lieberman) 2e p 813 (PDF p 841))"
+ },
+ "2.48.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What else improves the cemented cup bed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 65-3, p 812 (PDF p 840). Diagnosis: Acetabular rim cutter (for seating a flanged cemented polyethylene cup).\n\nWhat else improves the cemented cup bed?\nFive to eight drill holes 5-10 mm wide in the roof, ischium and pubis (step drill to avoid penetration) for torsional resistance; an iliac wing aspirator improves cement intrusion; two mixes of cement; pressurize (e.g., Exeter acetabular pressurizer) for 2-3 minutes; insert the cup on an introducer, inferior lip in relation to the transverse acetabular ligament. (source: Surgery of the Hip (Berry & Lieberman) 2e p 813 (PDF p 841))"
+ },
+ "2.48": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Acetabular rim cutter (for seating a flanged cemented polyethylene cup)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 65-3, p 812 (PDF p 840). Diagnosis: Acetabular rim cutter (for seating a flanged cemented polyethylene cup).\n\n\n\n### Q1. What is this?\nAn acetabular rim cutter, used in cemented acetabular preparation (from Conroy et al., cemented Exeter THA). (source: Surgery of the Hip (Berry & Lieberman) 2e p 812 (PDF p 840))\n\n### Q2. What does it do?\nIt is designed for use with flanged polyethylene cups: it produces a flat rim at the periphery of the acetabulum to aid seating of the flange of the cup. This gives a seal that improves pressurization of the cement as the cup is inserted, and so the quality of the cement mantle. (source: Surgery of the Hip (Berry & Lieberman) 2e p 812 (PDF p 840); Surgery of the Hip (Berry & Lieberman) 2e p 813 (PDF p 841))\n\n### Q3. What else improves the cemented cup bed?\nFive to eight drill holes 5-10 mm wide in the roof, ischium and pubis (step drill to avoid penetration) for torsional resistance; an iliac wing aspirator improves cement intrusion; two mixes of cement; pressurize (e.g., Exeter acetabular pressurizer) for 2-3 minutes; insert the cup on an introducer, inferior lip in relation to the transverse acetabular ligament. (source: Surgery of the Hip (Berry & Lieberman) 2e p 813 (PDF p 841))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-104.jpg"
+ },
+ "2.49.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.70 A and B, p 241 (PDF p 277). Diagnosis: Minimally invasive hip instruments: long-handled retractors, angulated acetabular insertion device and fibreoptic-lit retractor.\n\nWhat is this?\nAn array of retractors with long handles, an angulated acetabular insertion device, and fibreoptic lighting (B) for minimally invasive hip surgery. (source: Campbell's Operative Orthopaedics 15e p 241 (PDF p 277))"
+ },
+ "2.49.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why these special instruments?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.70 A and B, p 241 (PDF p 277). Diagnosis: Minimally invasive hip instruments: long-handled retractors, angulated acetabular insertion device and fibreoptic-lit retractor.\n\nWhy these special instruments?\nIn small incisions only part of the hip is exposed at a time. A long Charnley retractor blade avoids stretching the wound corners; acetabular retractors with long handles and narrower blades reduce clutter; some have fibreoptic lighting; angulated reamer shafts and component positioning devices reduce retraction on the inferior soft tissues; reamers with side cut-outs are easier to insert. (source: Campbell's Operative Orthopaedics 15e p 240 (PDF p 276))"
+ },
+ "2.49.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is the golden rule with small incisions?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.70 A and B, p 241 (PDF p 277). Diagnosis: Minimally invasive hip instruments: long-handled retractors, angulated acetabular insertion device and fibreoptic-lit retractor.\n\nWhat is the golden rule with small incisions?\nNever hesitate to lengthen the incision if exposure is inadequate: an operation done well through a larger incision is preferable to an unsatisfactory result through a small one. (source: Campbell's Operative Orthopaedics 15e p 240 (PDF p 276))"
+ },
+ "2.49": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Minimally invasive hip instruments: long-handled retractors, angulated acetabular insertion device and fibreoptic-lit retractor",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.70 A and B, p 241 (PDF p 277). Diagnosis: Minimally invasive hip instruments: long-handled retractors, angulated acetabular insertion device and fibreoptic-lit retractor.\n\n\n\n### Q1. What is this?\nAn array of retractors with long handles, an angulated acetabular insertion device, and fibreoptic lighting (B) for minimally invasive hip surgery. (source: Campbell's Operative Orthopaedics 15e p 241 (PDF p 277))\n\n### Q2. Why these special instruments?\nIn small incisions only part of the hip is exposed at a time. A long Charnley retractor blade avoids stretching the wound corners; acetabular retractors with long handles and narrower blades reduce clutter; some have fibreoptic lighting; angulated reamer shafts and component positioning devices reduce retraction on the inferior soft tissues; reamers with side cut-outs are easier to insert. (source: Campbell's Operative Orthopaedics 15e p 240 (PDF p 276))\n\n### Q3. What is the golden rule with small incisions?\nNever hesitate to lengthen the incision if exposure is inadequate: an operation done well through a larger incision is preferable to an unsatisfactory result through a small one. (source: Campbell's Operative Orthopaedics 15e p 240 (PDF p 276))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-105.jpg"
+ },
+ "2.50.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\nWhat is this?\nA retrieved bipolar head assembly: the outer metallic bipolar cup with complete wear-through of its inner polyethylene liner, giving a metal-on-metal articulation between the inner and outer heads. (source: PMC13810115 (Figure 3 legend))"
+ },
+ "2.50.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How does a bipolar work, and why was it designed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\nHow does a bipolar work, and why was it designed?\nDual-bearing design: an inner polyethylene liner articulates with the femoral head inside a larger metal outer shell that articulates with the native acetabulum - a low-friction bearing intended to reduce acetabular cartilage wear. The dual articulation was proposed to reduce wear; motion depends on inner head diameter (22-mm heads moved more inside the prosthesis than 32-mm). (source: PMC13810115 (Introduction); Rockwood and Green's Fractures in Adults 8e p 2051 (PDF p 2066))"
+ },
+ "2.50.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What went wrong here, and how do you suspect it?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\nWhat went wrong here, and how do you suspect it?\nConcealed inner PE wear - not visible on radiographs - until complete wear-through gave metal-on-metal contact, metallosis (blackish tissue), osteolysis and loosening. Suspect it in a painful bipolar with the femoral head eccentric in the bipolar cup and osteolysis, even with normal inflammatory markers. Treated by staged revision: debridement, ETO, cement spacer, then cementless THA. (source: PMC13810115 (Case presentation, Discussion))"
+ },
+ "2.50.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why do cobalt-chrome particles provoke less of the classic osteolysis reaction than PE?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\nWhy do cobalt-chrome particles provoke less of the classic osteolysis reaction than PE?\nCo-Cr particles are much smaller than PE particles and probably enter cells without inducing the inflammatory cytokine pathways of PE phagocytosis; but inside lysosomes and phagosomes (pH as low as 4.6) they corrode and raise local cobalt and chromium ions to potentially toxic levels. (source: Surgery of the Hip (Berry & Lieberman) 2e p 173 (PDF p 201))"
+ },
+ "2.50.5": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Contraindications to MoM?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\nContraindications to MoM?\nRenal impairment and women of childbearing age (teratogenic). (source: (Prof Khaled Fawzy), course 07 L04)"
+ },
+ "2.50": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Gundu G, Mootha AK et al. 2026, Cureus 'Metallosis Following Bipolar Hemiarthroplasty Due to Polyethylene Wear', Figure 3, PMC13810115. Diagnosis: Retrieved bipolar head assembly: outer bipolar shell with complete wear-through of the inner polyethylene liner, and the inner femoral head.\n\n\n\n### Q1. What is this?\nA retrieved bipolar head assembly: the outer metallic bipolar cup with complete wear-through of its inner polyethylene liner, giving a metal-on-metal articulation between the inner and outer heads. (source: PMC13810115 (Figure 3 legend))\n\n### Q2. How does a bipolar work, and why was it designed?\nDual-bearing design: an inner polyethylene liner articulates with the femoral head inside a larger metal outer shell that articulates with the native acetabulum - a low-friction bearing intended to reduce acetabular cartilage wear. The dual articulation was proposed to reduce wear; motion depends on inner head diameter (22-mm heads moved more inside the prosthesis than 32-mm). (source: PMC13810115 (Introduction); Rockwood and Green's Fractures in Adults 8e p 2051 (PDF p 2066))\n\n### Q3. What went wrong here, and how do you suspect it?\nConcealed inner PE wear - not visible on radiographs - until complete wear-through gave metal-on-metal contact, metallosis (blackish tissue), osteolysis and loosening. Suspect it in a painful bipolar with the femoral head eccentric in the bipolar cup and osteolysis, even with normal inflammatory markers. Treated by staged revision: debridement, ETO, cement spacer, then cementless THA. (source: PMC13810115 (Case presentation, Discussion))\n\n### Q4. Why do cobalt-chrome particles provoke less of the classic osteolysis reaction than PE?\nCo-Cr particles are much smaller than PE particles and probably enter cells without inducing the inflammatory cytokine pathways of PE phagocytosis; but inside lysosomes and phagosomes (pH as low as 4.6) they corrode and raise local cobalt and chromium ions to potentially toxic levels. (source: Surgery of the Hip (Berry & Lieberman) 2e p 173 (PDF p 201))\n\n### Q5. Contraindications to MoM?\nRenal impairment and women of childbearing age (teratogenic). (source: (Prof Khaled Fawzy), course 07 L04)\n\nNote: the paper's text cross-references its figures differently; the figure legend (Figure 3 = retrieved bipolar head assembly) is used.",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-107.jpg"
+ },
+ "2.51.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Lunz A et al. 2022, Arch Orthop Trauma Surg, Fig 4 a-c (panels rearranged), PMC9596578. Diagnosis: Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup.\n\nWhat is this?\nA custom-made articulating hip spacer: (a) a standard anatomically shaped femoral stem, (b) wrapped with antibiotic-loaded bone cement, the tip left free of cement for easy removal at second stage; (c) a hand-made antibiotic cement acetabular cup articulating with a metal femoral head (28-32 mm) on the cement-wrapped stem. (source: PMC9596578 (Fig. 4 legend; Methods))"
+ },
+ "2.51.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What are the types of spacers?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Lunz A et al. 2022, Arch Orthop Trauma Surg, Fig 4 a-c (panels rearranged), PMC9596578. Diagnosis: Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup.\n\nWhat are the types of spacers?\nHip Spacer Classification System: RA, resection arthroplasty (Girdlestone); type 1, static spacer (PMMA cap, femoral or femoral + acetabular); type 2, hemi-spacer (like a fixed-head hemiarthroplasty); type 3, articulating spacer (like a THA). Types 2 and 3 are mobile: A, commercial preformed; B, commercial molds; C, custom-made. PROSTALAC is a commercial articulating system (3A). (source: PMC9596578 (Discussion, Table 5))"
+ },
+ "2.51.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How much antibiotic in the cement, and how is it mixed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Lunz A et al. 2022, Arch Orthop Trauma Surg, Fig 4 a-c (panels rearranged), PMC9596578. Diagnosis: Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup.\n\nHow much antibiotic in the cement, and how is it mixed?\nGeneral rule (Miller): 2-4 g of heat-stable antibiotic per 40-g bag of cement (more than 2 g reduces compressive strength); heat-stable drugs: cephalosporins, aminoglycosides, vancomycin, clindamycin. In this paper's spacer (one centre's protocol, not a general rule): 40-80 g of gentamicin-loaded PMMA (Palacos R+G), with an antibiogram-specific antibiotic added when possible - in most cases 3 g vancomycin powder per 40 g of cement - put in as dough and shaped by hand. (source: Miller's Review of Orthopaedics 8e, PDF p 212; PMC9596578 (Methods))"
+ },
+ "2.51.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why articulating rather than static?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Lunz A et al. 2022, Arch Orthop Trauma Surg, Fig 4 a-c (panels rearranged), PMC9596578. Diagnosis: Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup.\n\nWhy articulating rather than static?\nArticulating spacers overcome the disadvantages of Girdlestone hips and static spacers: periarticular scarring, soft-tissue contracture, limb shortening, bone loss and poor function. Risks: acetabular wear, dislocation, spacer fracture, persistent infection. (source: PMC9596578 (Introduction))"
+ },
+ "2.51": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Lunz A et al. 2022, Arch Orthop Trauma Surg, Fig 4 a-c (panels rearranged), PMC9596578. Diagnosis: Custom-made antibiotic-loaded articulating hip spacer: standard femoral stem wrapped in antibiotic cement (tip left bare) with a metal head in a hand-made cement acetabular cup.\n\n\n\n### Q1. What is this?\nA custom-made articulating hip spacer: (a) a standard anatomically shaped femoral stem, (b) wrapped with antibiotic-loaded bone cement, the tip left free of cement for easy removal at second stage; (c) a hand-made antibiotic cement acetabular cup articulating with a metal femoral head (28-32 mm) on the cement-wrapped stem. (source: PMC9596578 (Fig. 4 legend; Methods))\n\n### Q2. What are the types of spacers?\nHip Spacer Classification System: RA, resection arthroplasty (Girdlestone); type 1, static spacer (PMMA cap, femoral or femoral + acetabular); type 2, hemi-spacer (like a fixed-head hemiarthroplasty); type 3, articulating spacer (like a THA). Types 2 and 3 are mobile: A, commercial preformed; B, commercial molds; C, custom-made. PROSTALAC is a commercial articulating system (3A). (source: PMC9596578 (Discussion, Table 5))\n\n### Q3. How much antibiotic in the cement, and how is it mixed?\nGeneral rule (Miller): 2-4 g of heat-stable antibiotic per 40-g bag of cement (more than 2 g reduces compressive strength); heat-stable drugs: cephalosporins, aminoglycosides, vancomycin, clindamycin. In this paper's spacer (one centre's protocol, not a general rule): 40-80 g of gentamicin-loaded PMMA (Palacos R+G), with an antibiogram-specific antibiotic added when possible - in most cases 3 g vancomycin powder per 40 g of cement - put in as dough and shaped by hand. (source: Miller's Review of Orthopaedics 8e, PDF p 212; PMC9596578 (Methods))\n\n### Q4. Why articulating rather than static?\nArticulating spacers overcome the disadvantages of Girdlestone hips and static spacers: periarticular scarring, soft-tissue contracture, limb shortening, bone loss and poor function. Risks: acetabular wear, dislocation, spacer fracture, persistent infection. (source: PMC9596578 (Introduction))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-108.jpg"
+ },
+ "2.52.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L24 Prof Mohamed Abdel Moneim, slide 'Irrigation and Debridement' (product image). Diagnosis: Pulsatile lavage system (handpiece with spray tip, tubing and battery pack).\n\nWhat is this?\nA pulsatile lavage device: irrigation and suction at the same time, at high, adjustable pressure. (source: (Prof Mohamed Abdel Moneim), course 07 L24)"
+ },
+ "2.52.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is it used in cemented THA?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L24 Prof Mohamed Abdel Moneim, slide 'Irrigation and Debridement' (product image). Diagnosis: Pulsatile lavage system (handpiece with spray tip, tubing and battery pack).\n\nHow is it used in cemented THA?\nAfter occluding the femoral canal, irrigate it with a pulsatile lavage system with a long straight tip and radially directed spray, to clear debris, marrow and blood from the cancellous trabeculae for maximal cement intrusion; thorough lavage also reduces marrow embolization during pressurization and stem insertion. The acetabulum is also cleaned with pulsatile lavage before cementing. (source: Campbell's Operative Orthopaedics 15e p 233 (PDF p 269); Campbell's Operative Orthopaedics 15e p 227 (PDF p 263))"
+ },
+ "2.52.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Any problem with it in infection (DAIR)?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L24 Prof Mohamed Abdel Moneim, slide 'Irrigation and Debridement' (product image). Diagnosis: Pulsatile lavage system (handpiece with spray tip, tubing and battery pack).\n\nAny problem with it in infection (DAIR)?\nThe lecturer prefers a low-pressure bulb syringe in DAIR: high-pressure pulsatile lavage drives organisms deeper, carries them from one area to another and may damage tissue and bone. Campbell's own debridement technique, however, irrigates with normal saline via pulsatile lavage, then dilute antiseptic, then saline - the sources differ; quote both if asked. (source: (Prof Mohamed Abdel Moneim), course 07 L24; Campbell's Operative Orthopaedics 15e p 284 (PDF p 320))"
+ },
+ "2.52": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Pulsatile lavage system (handpiece with spray tip, tubing and battery pack)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Hip Arthroplasty course 07, L24 Prof Mohamed Abdel Moneim, slide 'Irrigation and Debridement' (product image). Diagnosis: Pulsatile lavage system (handpiece with spray tip, tubing and battery pack).\n\n\n\n### Q1. What is this?\nA pulsatile lavage device: irrigation and suction at the same time, at high, adjustable pressure. (source: (Prof Mohamed Abdel Moneim), course 07 L24)\n\n### Q2. How is it used in cemented THA?\nAfter occluding the femoral canal, irrigate it with a pulsatile lavage system with a long straight tip and radially directed spray, to clear debris, marrow and blood from the cancellous trabeculae for maximal cement intrusion; thorough lavage also reduces marrow embolization during pressurization and stem insertion. The acetabulum is also cleaned with pulsatile lavage before cementing. (source: Campbell's Operative Orthopaedics 15e p 233 (PDF p 269); Campbell's Operative Orthopaedics 15e p 227 (PDF p 263))\n\n### Q3. Any problem with it in infection (DAIR)?\nThe lecturer prefers a low-pressure bulb syringe in DAIR: high-pressure pulsatile lavage drives organisms deeper, carries them from one area to another and may damage tissue and bone. Campbell's own debridement technique, however, irrigates with normal saline via pulsatile lavage, then dilute antiseptic, then saline - the sources differ; quote both if asked. (source: (Prof Mohamed Abdel Moneim), course 07 L24; Campbell's Operative Orthopaedics 15e p 284 (PDF p 320))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-109.jpg"
+ },
+ "2.53.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.142, p 300 (PDF p 336). Diagnosis: Femoral component extractor for a modular stem: bolts clamp the modular neck; T-handle/slap hammer.\n\nWhat is this?\nA femoral component extractor for a modular femoral component: bolts are tightened around the modular femoral neck and the device is attached to a slap hammer for component removal. (source: Campbell's Operative Orthopaedics 15e p 300 (PDF p 336))"
+ },
+ "2.53.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How do you extract a stem with a fixed head versus a modular head?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.142, p 300 (PDF p 336). Diagnosis: Femoral component extractor for a modular stem: bolts clamp the modular neck; T-handle/slap hammer.\n\nHow do you extract a stem with a fixed head versus a modular head?\nFixed head: a commercial extraction device with slap hammer or driving platform that passes over the head and hooks around the neck. Modular head: standard devices only pull the head off; most systems have a specific extractor (a hook through a hole in the stem, a threaded device into the stem, or a clamp on the neck) - get it from the manufacturer; devices that bolt onto the modular neck help if none is available. No device: use the collar as a driving platform and tap the stem out with a punch. (source: Campbell's Operative Orthopaedics 15e p 299 (PDF p 335))"
+ },
+ "2.53.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What if it will not come out?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.142, p 300 (PDF p 336). Diagnosis: Femoral component extractor for a modular stem: bolts clamp the modular neck; T-handle/slap hammer.\n\nWhat if it will not come out?\nRemove the lateral cement over the shoulder of curved stems; precoated or porous stems need the proximal cement or coating separated with a long thin burr; if forceful blows fail, an extended trochanteric osteotomy or a cortical window gives access. (source: Campbell's Operative Orthopaedics 15e p 300 (PDF p 336); Campbell's Operative Orthopaedics 15e p 301 (PDF p 337))"
+ },
+ "2.53": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Femoral component extractor for a modular stem: bolts clamp the modular neck; T-handle/slap hammer",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.142, p 300 (PDF p 336). Diagnosis: Femoral component extractor for a modular stem: bolts clamp the modular neck; T-handle/slap hammer.\n\n\n\n### Q1. What is this?\nA femoral component extractor for a modular femoral component: bolts are tightened around the modular femoral neck and the device is attached to a slap hammer for component removal. (source: Campbell's Operative Orthopaedics 15e p 300 (PDF p 336))\n\n### Q2. How do you extract a stem with a fixed head versus a modular head?\nFixed head: a commercial extraction device with slap hammer or driving platform that passes over the head and hooks around the neck. Modular head: standard devices only pull the head off; most systems have a specific extractor (a hook through a hole in the stem, a threaded device into the stem, or a clamp on the neck) - get it from the manufacturer; devices that bolt onto the modular neck help if none is available. No device: use the collar as a driving platform and tap the stem out with a punch. (source: Campbell's Operative Orthopaedics 15e p 299 (PDF p 335))\n\n### Q3. What if it will not come out?\nRemove the lateral cement over the shoulder of curved stems; precoated or porous stems need the proximal cement or coating separated with a long thin burr; if forceful blows fail, an extended trochanteric osteotomy or a cortical window gives access. (source: Campbell's Operative Orthopaedics 15e p 300 (PDF p 336); Campbell's Operative Orthopaedics 15e p 301 (PDF p 337))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-110.jpg"
+ },
+ "2.54.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.77, p 245 (PDF p 281); caption and drawing below cropped off. Diagnosis: Trochanteric fixation plate with proximal hooks and cable (Accord plate) - trochanteric claw.\n\nWhat is this?\nA trochanteric fixation plate (Accord): the trochanteric fragment is captured by proximal hooks; the plate extension is fixed to the femur with cerclage cables; it can stabilize a standard or extended trochanteric osteotomy. (source: Campbell's Operative Orthopaedics 15e p 245 (PDF p 281))"
+ },
+ "2.54.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "When is a trochanteric osteotomy done in THA?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.77, p 245 (PDF p 281); caption and drawing below cropped off. Diagnosis: Trochanteric fixation plate with proximal hooks and cable (Accord plate) - trochanteric claw.\n\nWhen is a trochanteric osteotomy done in THA?\nMarkedly distorted anatomy (ankylosis or fusion, severe protrusio, high developmental dislocation), residual abductor laxity (distal advancement), and revision - for exposure and to extract the femoral component without fracturing the femur. (source: Campbell's Operative Orthopaedics 15e p 242 (PDF p 278))"
+ },
+ "2.54.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How should the trochanter be fixed, and what goes wrong?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.77, p 245 (PDF p 281); caption and drawing below cropped off. Diagnosis: Trochanteric fixation plate with proximal hooks and cable (Accord plate) - trochanteric claw.\n\nHow should the trochanter be fixed, and what goes wrong?\nUnion needs compression across the osteotomy and fixation against vertical and anterior displacement; anatomic or slightly distal reattachment unites within 6 months, while superior and medial tilt leads to delayed union or nonunion; do not abduct more than 10-15 degrees during reattachment. Wiring gave nonunion rates of 25%; extramedullary cable devices (cable-grip, hook plates) are preferred. Delay full weight bearing 4-6 weeks if fixation is not rigid. Disadvantages of osteotomy include nonunion, wire breakage and bursitis. (source: Campbell's Operative Orthopaedics 15e p 244 (PDF p 280); Campbell's Operative Orthopaedics 15e p 242 (PDF p 278))"
+ },
+ "2.54": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Trochanteric fixation plate with proximal hooks and cable (Accord plate) - trochanteric claw",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Campbell's Operative Orthopaedics 15e, Fig 4.77, p 245 (PDF p 281); caption and drawing below cropped off. Diagnosis: Trochanteric fixation plate with proximal hooks and cable (Accord plate) - trochanteric claw.\n\n\n\n### Q1. What is this?\nA trochanteric fixation plate (Accord): the trochanteric fragment is captured by proximal hooks; the plate extension is fixed to the femur with cerclage cables; it can stabilize a standard or extended trochanteric osteotomy. (source: Campbell's Operative Orthopaedics 15e p 245 (PDF p 281))\n\n### Q2. When is a trochanteric osteotomy done in THA?\nMarkedly distorted anatomy (ankylosis or fusion, severe protrusio, high developmental dislocation), residual abductor laxity (distal advancement), and revision - for exposure and to extract the femoral component without fracturing the femur. (source: Campbell's Operative Orthopaedics 15e p 242 (PDF p 278))\n\n### Q3. How should the trochanter be fixed, and what goes wrong?\nUnion needs compression across the osteotomy and fixation against vertical and anterior displacement; anatomic or slightly distal reattachment unites within 6 months, while superior and medial tilt leads to delayed union or nonunion; do not abduct more than 10-15 degrees during reattachment. Wiring gave nonunion rates of 25%; extramedullary cable devices (cable-grip, hook plates) are preferred. Delay full weight bearing 4-6 weeks if fixation is not rigid. Disadvantages of osteotomy include nonunion, wire breakage and bursitis. (source: Campbell's Operative Orthopaedics 15e p 244 (PDF p 280); Campbell's Operative Orthopaedics 15e p 242 (PDF p 278))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-111.jpg"
+ },
+ "2.55.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-2 A and B, p 1057 (PDF p 1085); from Mitchell et al., JBJS Br 2003. Diagnosis: Acetabular cup removal system: size-specific curved blades on a rotating handle centred by a head - short blade (A) and full-radius blade (B) (Explant type).\n\nWhat is this?\nThin, stiff, size-specific curved blades that match the outside diameter of the acetabular component to be removed: A, the shorter blade opens the interface at the periphery of the cup; B, the longer blade extracts the cup with minimal bone loss. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085))"
+ },
+ "2.55.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is it used?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-2 A and B, p 1057 (PDF p 1085); from Mitchell et al., JBJS Br 2003. Diagnosis: Acetabular cup removal system: size-specific curved blades on a rotating handle centred by a head - short blade (A) and full-radius blade (B) (Explant type).\n\nHow is it used?\nThe curved blade, specific to the shell's outer diameter, is attached to a rotating handle centred in the polyethylene liner by a head of the right size (Explant Acetabular Removal System); if the liner is removed a trial liner is put in to centre it. The truncated blade first, then the thin full-radius blade to fully release the implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))"
+ },
+ "2.55.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What results?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-2 A and B, p 1057 (PDF p 1085); from Mitchell et al., JBJS Br 2003. Diagnosis: Acetabular cup removal system: size-specific curved blades on a rotating handle centred by a head - short blade (A) and full-radius blade (B) (Explant type).\n\nWhat results?\nIn 31 cases shell removal took no more than 5 minutes; the median difference between removed implant and final reamer was 4 mm - no more bone loss than the blade thickness; shells came out without host bone except bone grown into the coating. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))"
+ },
+ "2.55": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Acetabular cup removal system: size-specific curved blades on a rotating handle centred by a head - short blade (A) and full-radius blade (B) (Explant type)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-2 A and B, p 1057 (PDF p 1085); from Mitchell et al., JBJS Br 2003. Diagnosis: Acetabular cup removal system: size-specific curved blades on a rotating handle centred by a head - short blade (A) and full-radius blade (B) (Explant type).\n\n\n\n### Q1. What is this?\nThin, stiff, size-specific curved blades that match the outside diameter of the acetabular component to be removed: A, the shorter blade opens the interface at the periphery of the cup; B, the longer blade extracts the cup with minimal bone loss. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085))\n\n### Q2. How is it used?\nThe curved blade, specific to the shell's outer diameter, is attached to a rotating handle centred in the polyethylene liner by a head of the right size (Explant Acetabular Removal System); if the liner is removed a trial liner is put in to centre it. The truncated blade first, then the thin full-radius blade to fully release the implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))\n\n### Q3. What results?\nIn 31 cases shell removal took no more than 5 minutes; the median difference between removed implant and final reamer was 4 mm - no more bone loss than the blade thickness; shells came out without host bone except bone grown into the coating. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-112.jpg"
+ },
+ "2.56.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-3, p 1057 (PDF p 1085). Diagnosis: Curved (acetabular) osteotomes for removing an acetabular component.\n\nWhat is this?\nCurved osteotomes traditionally used for removal of an uncemented acetabular component. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085))"
+ },
+ "2.56.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is the drawback compared with size-specific blades?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-3, p 1057 (PDF p 1085). Diagnosis: Curved (acetabular) osteotomes for removing an acetabular component.\n\nWhat is the drawback compared with size-specific blades?\nThe traditional technique loosens the shell with curved osteotomes with the potential for additional bone loss; the preferred technique uses short and long size-specific blades (Explant type). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085); Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))"
+ },
+ "2.56.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How do you remove a cemented all-polyethylene cup?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-3, p 1057 (PDF p 1085). Diagnosis: Curved (acetabular) osteotomes for removing an acetabular component.\n\nHow do you remove a cemented all-polyethylene cup?\nDisrupt the cup-cement bond with curved osteotomes tapped along the interface; or thin the cup with sequential reamers until flexible; or drill a hole for a threaded extractor; or section it with a high-speed burr. Remove cement piecemeal with cement-splitting osteotomes; intrapelvic cement only if infected or symptomatic. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))"
+ },
+ "2.56": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Curved (acetabular) osteotomes for removing an acetabular component",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-3, p 1057 (PDF p 1085). Diagnosis: Curved (acetabular) osteotomes for removing an acetabular component.\n\n\n\n### Q1. What is this?\nCurved osteotomes traditionally used for removal of an uncemented acetabular component. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085))\n\n### Q2. What is the drawback compared with size-specific blades?\nThe traditional technique loosens the shell with curved osteotomes with the potential for additional bone loss; the preferred technique uses short and long size-specific blades (Explant type). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1057 (PDF p 1085); Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))\n\n### Q3. How do you remove a cemented all-polyethylene cup?\nDisrupt the cup-cement bond with curved osteotomes tapped along the interface; or thin the cup with sequential reamers until flexible; or drill a hole for a threaded extractor; or section it with a high-speed burr. Remove cement piecemeal with cement-splitting osteotomes; intrapelvic cement only if infected or symptomatic. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1056 (PDF p 1084))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-113.jpg"
+ },
+ "2.57.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-5 A-K, p 1059 (PDF p 1087); from Masri et al., JAAOS 2005. Diagnosis: Stem extractor system and cement-plug instruments: slap hammer, drill-guide centralizers, cement plug taps and drills, extractor for a monoblock stem.\n\nWhat is this?\nInstruments used to remove the femoral stem and the cement plug: A, slap hammer; B, drill guide centralizers (equal to the canal diameter); C, handle; D, cement plug taps to engage and extract the plug retrograde; E and H, assembly tools; F and G, cement plug drills; I and J, drill guides; K, extractor for a monoblock stem. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087))"
+ },
+ "2.57.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is the plug removed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-5 A-K, p 1059 (PDF p 1087); from Masri et al., JAAOS 2005. Diagnosis: Stem extractor system and cement-plug instruments: slap hammer, drill-guide centralizers, cement plug taps and drills, extractor for a monoblock stem.\n\nHow is the plug removed?\nAfter the proximal cement is removed the plug is extracted retrograde: the centralized drill guide directs the drill into the centre of the plug, a tap engages it and the slap hammer pulls it out. If the tap fails, drill through, pass a guide wire, check position on fluoroscopy, ream over it and use reverse hooks. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087))"
+ },
+ "2.57.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why centralize the drill?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-5 A-K, p 1059 (PDF p 1087); from Masri et al., JAAOS 2005. Diagnosis: Stem extractor system and cement-plug instruments: slap hammer, drill-guide centralizers, cement plug taps and drills, extractor for a monoblock stem.\n\nWhy centralize the drill?\nAfter removal of a varus stem the channel in the cement tends to guide a drill or osteotome into the cortex; a centering sleeve used as a drill guide positions the drill bit precisely in the centre of the plug. (source: Campbell's Operative Orthopaedics 15e p 306 (PDF p 342); Campbell's Operative Orthopaedics 15e p 307 (PDF p 343))"
+ },
+ "2.57": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Stem extractor system and cement-plug instruments: slap hammer, drill-guide centralizers, cement plug taps and drills, extractor for a monoblock stem",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-5 A-K, p 1059 (PDF p 1087); from Masri et al., JAAOS 2005. Diagnosis: Stem extractor system and cement-plug instruments: slap hammer, drill-guide centralizers, cement plug taps and drills, extractor for a monoblock stem.\n\n\n\n### Q1. What is this?\nInstruments used to remove the femoral stem and the cement plug: A, slap hammer; B, drill guide centralizers (equal to the canal diameter); C, handle; D, cement plug taps to engage and extract the plug retrograde; E and H, assembly tools; F and G, cement plug drills; I and J, drill guides; K, extractor for a monoblock stem. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087))\n\n### Q2. How is the plug removed?\nAfter the proximal cement is removed the plug is extracted retrograde: the centralized drill guide directs the drill into the centre of the plug, a tap engages it and the slap hammer pulls it out. If the tap fails, drill through, pass a guide wire, check position on fluoroscopy, ream over it and use reverse hooks. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087))\n\n### Q3. Why centralize the drill?\nAfter removal of a varus stem the channel in the cement tends to guide a drill or osteotome into the cortex; a centering sleeve used as a drill guide positions the drill bit precisely in the centre of the plug. (source: Campbell's Operative Orthopaedics 15e p 306 (PDF p 342); Campbell's Operative Orthopaedics 15e p 307 (PDF p 343))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-115.jpg"
+ },
+ "2.58.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-6, p 1060 (PDF p 1088); from Masri et al., JAAOS 2005. Diagnosis: Thin flexible osteotomes matched to the stem geometry for disrupting ingrowth around a proximally coated cementless stem.\n\nWhat is this?\nThin flexible osteotomes used to disrupt the bony interface at the metaphyseal portion of a proximally coated cementless stem; their geometry matches the stem: O and P, straight osteotomes for the anterior and posterior surfaces; N, curved osteotomes for the medial border and shoulder of the stem. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))"
+ },
+ "2.58.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How do you remove a well-fixed proximally coated stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-6, p 1060 (PDF p 1088); from Masri et al., JAAOS 2005. Diagnosis: Thin flexible osteotomes matched to the stem geometry for disrupting ingrowth around a proximally coated cementless stem.\n\nHow do you remove a well-fixed proximally coated stem?\nVery sharp flexible osteotomes or thin high-speed burrs break down the metaphyseal ingrowth; repeated attempts with a stem extractor give shear across the interface. A short ETO may help; a Gigli saw can debond medially if there is no collar (or after the collar is cut off). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087); Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))"
+ },
+ "2.58.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "And a fully coated stem?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-6, p 1060 (PDF p 1088); from Masri et al., JAAOS 2005. Diagnosis: Thin flexible osteotomes matched to the stem geometry for disrupting ingrowth around a proximally coated cementless stem.\n\nAnd a fully coated stem?\nETO with the stem in situ; section the stem with metal-cutting burrs; remove the proximal part, then the distal cylinder with trephines 0.5 mm larger than the stem - order five or six sterile trephines ahead. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))"
+ },
+ "2.58": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Thin flexible osteotomes matched to the stem geometry for disrupting ingrowth around a proximally coated cementless stem",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 87-6, p 1060 (PDF p 1088); from Masri et al., JAAOS 2005. Diagnosis: Thin flexible osteotomes matched to the stem geometry for disrupting ingrowth around a proximally coated cementless stem.\n\n\n\n### Q1. What is this?\nThin flexible osteotomes used to disrupt the bony interface at the metaphyseal portion of a proximally coated cementless stem; their geometry matches the stem: O and P, straight osteotomes for the anterior and posterior surfaces; N, curved osteotomes for the medial border and shoulder of the stem. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))\n\n### Q2. How do you remove a well-fixed proximally coated stem?\nVery sharp flexible osteotomes or thin high-speed burrs break down the metaphyseal ingrowth; repeated attempts with a stem extractor give shear across the interface. A short ETO may help; a Gigli saw can debond medially if there is no collar (or after the collar is cut off). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1059 (PDF p 1087); Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))\n\n### Q3. And a fully coated stem?\nETO with the stem in situ; section the stem with metal-cutting burrs; remove the proximal part, then the distal cylinder with trephines 0.5 mm larger than the stem - order five or six sterile trephines ahead. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1060 (PDF p 1088))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-116.jpg"
+ },
+ "2.59.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 102-2, p 1222 (PDF p 1250). Diagnosis: Hole gauge (sizing plate) used to measure the real diameter of the stem and reamers.\n\nWhat is this?\nA hole gauge used with a fully porous-coated stem: here the labelled implant size was 15 mm but the stem measured 15.5 mm, so the femur was reamed to 15 mm for an appropriate press-fit without increasing fracture risk. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1222 (PDF p 1250))"
+ },
+ "2.59.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why measure?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 102-2, p 1222 (PDF p 1250). Diagnosis: Hole gauge (sizing plate) used to measure the real diameter of the stem and reamers.\n\nWhy measure?\nThe labelled size of the final implant may differ from the manufacturer's stated size; with a straight stem under-reaming by 0.5 mm and no more is considered safe, and the hole gauge ensures the intended under-reaming is accurate. Old, repeatedly sharpened reamers lose material and cut smaller than marked - gauge both the final reamer and the implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1221 (PDF p 1249); Surgery of the Hip (Berry & Lieberman) 2e p 1152 (PDF p 1180))"
+ },
+ "2.59.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is an extensively coated stem fitted?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 102-2, p 1222 (PDF p 1250). Diagnosis: Hole gauge (sizing plate) used to measure the real diameter of the stem and reamers.\n\nHow is an extensively coated stem fitted?\nUnder-ream 0.5 mm below the implant (line-to-line for some long bowed stems) for a tight 'scratch fit' over 4-6 cm; a same-size reamer should stop 4-6 cm proud; an intraoperative film with the final reamer checks alignment and fill. Stems 10.5-21.0 mm diameter. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1151 (PDF p 1179))"
+ },
+ "2.59": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Hole gauge (sizing plate) used to measure the real diameter of the stem and reamers",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 102-2, p 1222 (PDF p 1250). Diagnosis: Hole gauge (sizing plate) used to measure the real diameter of the stem and reamers.\n\n\n\n### Q1. What is this?\nA hole gauge used with a fully porous-coated stem: here the labelled implant size was 15 mm but the stem measured 15.5 mm, so the femur was reamed to 15 mm for an appropriate press-fit without increasing fracture risk. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1222 (PDF p 1250))\n\n### Q2. Why measure?\nThe labelled size of the final implant may differ from the manufacturer's stated size; with a straight stem under-reaming by 0.5 mm and no more is considered safe, and the hole gauge ensures the intended under-reaming is accurate. Old, repeatedly sharpened reamers lose material and cut smaller than marked - gauge both the final reamer and the implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1221 (PDF p 1249); Surgery of the Hip (Berry & Lieberman) 2e p 1152 (PDF p 1180))\n\n### Q3. How is an extensively coated stem fitted?\nUnder-ream 0.5 mm below the implant (line-to-line for some long bowed stems) for a tight 'scratch fit' over 4-6 cm; a same-size reamer should stop 4-6 cm proud; an intraoperative film with the final reamer checks alignment and fill. Stems 10.5-21.0 mm diameter. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1151 (PDF p 1179))\n\nNote: the stem on the gauge is seen from its neck end (trunnion and neck in front); its coated shaft passes through a gauge hole - legend: fully porous-coated stem.",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-117.jpg"
+ },
+ "2.60.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-2 (top) and 98-4 (bottom), p 1172 (PDF p 1200). Diagnosis: Revision femoral rasp with handle (top) and distal rasp attached to a modular proximal trial body and handle (bottom) - tapered fluted modular system.\n\nWhat is this?\nTop: a femoral rasp with its handle attached; bottom: the distal rasp attached to the modular proximal body and handle (instruments of an uncemented tapered fluted modular revision stem). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200))"
+ },
+ "2.60.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is the canal prepared?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-2 (top) and 98-4 (bottom), p 1172 (PDF p 1200). Diagnosis: Revision femoral rasp with handle (top) and distal rasp attached to a modular proximal trial body and handle (bottom) - tapered fluted modular system.\n\nHow is the canal prepared?\nReam the diaphysis to a tapered cone until firm endosteal contact; rasping gives a good press-fit, and the rasp doubles as a distal trial once the handle is uncoupled; a trial before the definitive stem matters with the smallest proximal body, as the real tapered stem may not go as far as the trial. The definitive stem should be at least two diaphyseal diameters below a defect or osteotomy exit. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200); Surgery of the Hip (Berry & Lieberman) 2e p 1170 (PDF p 1198))"
+ },
+ "2.60.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is the risk if wedging is poor?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-2 (top) and 98-4 (bottom), p 1172 (PDF p 1200). Diagnosis: Revision femoral rasp with handle (top) and distal rasp attached to a modular proximal trial body and handle (bottom) - tapered fluted modular system.\n\nWhat is the risk if wedging is poor?\nGood press-fit (wedging) in the diaphysis must be confirmed; if not, the implant may subside and fail. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))"
+ },
+ "2.60": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Revision femoral rasp with handle (top) and distal rasp attached to a modular proximal trial body and handle (bottom) - tapered fluted modular system",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-2 (top) and 98-4 (bottom), p 1172 (PDF p 1200). Diagnosis: Revision femoral rasp with handle (top) and distal rasp attached to a modular proximal trial body and handle (bottom) - tapered fluted modular system.\n\n\n\n### Q1. What is this?\nTop: a femoral rasp with its handle attached; bottom: the distal rasp attached to the modular proximal body and handle (instruments of an uncemented tapered fluted modular revision stem). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200))\n\n### Q2. How is the canal prepared?\nReam the diaphysis to a tapered cone until firm endosteal contact; rasping gives a good press-fit, and the rasp doubles as a distal trial once the handle is uncoupled; a trial before the definitive stem matters with the smallest proximal body, as the real tapered stem may not go as far as the trial. The definitive stem should be at least two diaphyseal diameters below a defect or osteotomy exit. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200); Surgery of the Hip (Berry & Lieberman) 2e p 1170 (PDF p 1198))\n\n### Q3. What is the risk if wedging is poor?\nGood press-fit (wedging) in the diaphysis must be confirmed; if not, the implant may subside and fail. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-118.jpg"
+ },
+ "2.61.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-7 (left, courtesy Zimmer) and 98-6 (right), p 1173 (PDF p 1201). Diagnosis: Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right).\n\nWhat is this?\nA modular uncemented tapered fluted revision femoral stem: the distal tapered fluted stem, the proximal body and the locking nut; right, the definitive distal implant with a choice of proximal trial bodies. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))"
+ },
+ "2.61.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How does it achieve fixation?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-7 (left, courtesy Zimmer) and 98-6 (right), p 1173 (PDF p 1201). Diagnosis: Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right).\n\nHow does it achieve fixation?\nThe femur is reamed to a tapered cone and the fluted tapered stem is wedged into the diaphysis for primary stability (Wagner: contact zone 70-100 mm). Flutes resist rotation and leave space for revascularization; a less stiff implant gives less stress shielding than fully coated cylinders. Some flutes contact only in the coronal plane, leaving a bare area anteriorly and posteriorly. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1170 (PDF p 1198); Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200))"
+ },
+ "2.61.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Why modular?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-7 (left, courtesy Zimmer) and 98-6 (right), p 1173 (PDF p 1201). Diagnosis: Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right).\n\nWhy modular?\nWith a tapered stem it is hard to predict where it will stabilize; proximal bodies of different lengths allow the distal part to be seated for rotational stability while leg length, offset and version (dial-in about +/-30 degrees) are restored. The price is a modular junction at a high-stress site. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))"
+ },
+ "2.61.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "When is it not suitable?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-7 (left, courtesy Zimmer) and 98-6 (right), p 1173 (PDF p 1201). Diagnosis: Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right).\n\nWhen is it not suitable?\nPaprosky type 4 femurs (damaged metaphysis and diaphysis with a widened canal) - a wedge fit is hard and a tapered stem is contraindicated. It does well where fully coated stems fail for lack of scratch fit (short isthmus). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199))"
+ },
+ "2.61": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right)",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Figs 98-7 (left, courtesy Zimmer) and 98-6 (right), p 1173 (PDF p 1201). Diagnosis: Modular tapered fluted titanium revision stem: distal fluted stem, proximal body and locking nut (left); definitive distal stem with choice of proximal trial bodies (right).\n\n\n\n### Q1. What is this?\nA modular uncemented tapered fluted revision femoral stem: the distal tapered fluted stem, the proximal body and the locking nut; right, the definitive distal implant with a choice of proximal trial bodies. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))\n\n### Q2. How does it achieve fixation?\nThe femur is reamed to a tapered cone and the fluted tapered stem is wedged into the diaphysis for primary stability (Wagner: contact zone 70-100 mm). Flutes resist rotation and leave space for revascularization; a less stiff implant gives less stress shielding than fully coated cylinders. Some flutes contact only in the coronal plane, leaving a bare area anteriorly and posteriorly. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1170 (PDF p 1198); Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1172 (PDF p 1200))\n\n### Q3. Why modular?\nWith a tapered stem it is hard to predict where it will stabilize; proximal bodies of different lengths allow the distal part to be seated for rotational stability while leg length, offset and version (dial-in about +/-30 degrees) are restored. The price is a modular junction at a high-stress site. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))\n\n### Q4. When is it not suitable?\nPaprosky type 4 femurs (damaged metaphysis and diaphysis with a widened canal) - a wedge fit is hard and a tapered stem is contraindicated. It does well where fully coated stems fail for lack of scratch fit (short isthmus). (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-119.jpg"
+ },
+ "2.62.1": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "What is this?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 98-9, p 1173 (PDF p 1201). Diagnosis: Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body.\n\nWhat is this?\nInstruments for implanting the proximal body of a modular tapered revision stem - guide rod, impactor, locking nut and torque screwdriver - with the definitive proximal body. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))"
+ },
+ "2.62.2": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "How is the proximal body chosen and fixed?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 98-9, p 1173 (PDF p 1201). Diagnosis: Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body.\n\nHow is the proximal body chosen and fixed?\nAfter the definitive distal stem is seated, a trial proximal body is secured by a nut or screw on the threaded part of the Morse taper (without touching the taper itself, to avoid damaging it); with a trial head, test stability and leg length, change the body for length or anteversion, then secure the definitive proximal body. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))"
+ },
+ "2.62.3": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Does the head-neck taper matter?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 98-9, p 1173 (PDF p 1201). Diagnosis: Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body.\n\nDoes the head-neck taper matter?\nYes - taper connections of modular joints can be an important source of metal wear and corrosion products. Collier found no corrosion products in 91 hips with the same alloy for head and stem, but corrosion products in 25 of 48 hips with a titanium-alloy stem and a cobalt-chromium head; these products may be inflammatory. (source: Surgery of the Hip (Berry & Lieberman) 2e p 173 (PDF p 201))"
+ },
+ "2.62.4": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Can it be assembled outside the patient?",
+  "cut": false,
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 98-9, p 1173 (PDF p 1201). Diagnosis: Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body.\n\nCan it be assembled outside the patient?\nYes - in situ (easier with an ETO, the usual case) or on the back table before implantation; the choice depends on how predictably the implant will seat from trials. Back-table assembly through the endofemoral route suits cases needing a short implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1174 (PDF p 1202))"
+ },
+ "2.62": {
+  "l": "Implant spot cases — Hip arthroplasty",
+  "t": "Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body",
+  "b": "Operative-committee implant case (Hip arthroplasty). Image: Surgery of the Hip (Berry & Lieberman) 2e, Fig 98-9, p 1173 (PDF p 1201). Diagnosis: Instruments for implanting the proximal body of a modular revision stem: guide rod, impactor, locking nut and torque screwdriver, with the definitive proximal body.\n\n\n\n### Q1. What is this?\nInstruments for implanting the proximal body of a modular tapered revision stem - guide rod, impactor, locking nut and torque screwdriver - with the definitive proximal body. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))\n\n### Q2. How is the proximal body chosen and fixed?\nAfter the definitive distal stem is seated, a trial proximal body is secured by a nut or screw on the threaded part of the Morse taper (without touching the taper itself, to avoid damaging it); with a trial head, test stability and leg length, change the body for length or anteversion, then secure the definitive proximal body. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1173 (PDF p 1201))\n\n### Q3. Does the head-neck taper matter?\nYes - taper connections of modular joints can be an important source of metal wear and corrosion products. Collier found no corrosion products in 91 hips with the same alloy for head and stem, but corrosion products in 25 of 48 hips with a titanium-alloy stem and a cobalt-chromium head; these products may be inflammatory. (source: Surgery of the Hip (Berry & Lieberman) 2e p 173 (PDF p 201))\n\n### Q4. Can it be assembled outside the patient?\nYes - in situ (easier with an ETO, the usual case) or on the back table before implantation; the choice depends on how predictably the implant will seat from trials. Back-table assembly through the endofemoral route suits cases needing a short implant. (source: Surgery of the Hip (Berry & Lieberman) 2e p 1171 (PDF p 1199); Surgery of the Hip (Berry & Lieberman) 2e p 1174 (PDF p 1202))",
+  "cut": false,
+  "img": "https://trans-pro-lectures.github.io/lecture-player/implant-spot/img/hip_arthro/hip_arthro-120.jpg"
  },
  "3.01.1": {
   "l": "Implant spot cases — Knee, shoulder & elbow arthroplasty",
