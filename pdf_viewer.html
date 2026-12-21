@@ -308,7 +308,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc =
 
 const $ = id => document.getElementById(id);
 const state = {
-  pdf: null, bytes: null, bookName: "", fileSize: 0,
+  pdf: null, file: null, bookName: "", fileSize: 0,
   fileHandle: null,       // where the PDF came from: Save's dialog opens in its folder
   page: 1, rendering: false, pendingPage: null, drawnPage: null, restoreTop: null,
 };
@@ -446,20 +446,49 @@ drop.addEventListener("drop", async e => {
   openPdf(f, h && h.kind === "file" ? h : null);
 });
 
+// pdf.js asks for byte ranges; they are sliced from the File (on disk), so a
+// book is never held whole in memory.
+const RANGE_CHUNK = 262144;
+class FileRange extends pdfjsLib.PDFDataRangeTransport {
+  constructor(file, first) { super(file.size, first); this.file = file; }
+  requestDataRange(begin, end) {
+    this.file.slice(begin, end).arrayBuffer()
+      .then(b => this.onDataRange(begin, new Uint8Array(b)))
+      .catch(err => console.warn("PDF Viewer: could not read part of the file -", err));
+  }
+}
+
 async function openPdf(file, handle) {
   $("msg").textContent = "";
   if (!file || !/\.pdf$/i.test(file.name)) { $("msg").textContent = "Choose a PDF file."; return; }
   savePos();                                   // the file being left
-  let pdf, bytes;
+  // the file being left goes first: a phone has no room for two big books
+  if (state.pdf) {
+    const old = state.pdf;
+    state.pdf = null;
+    $("view").classList.remove("on");
+    $("start").hidden = false;
+    old.destroy().catch(() => {});
+  }
+  $("msg").style.color = "var(--muted)";
+  $("msg").textContent = "Opening " + file.name + "…";
+  let pdf;
   try {
-    // pdf.js takes ownership of the buffer it is given; the original bytes are kept for Save
-    bytes = await file.arrayBuffer();
-    pdf = await pdfjsLib.getDocument({ data: bytes.slice(0) }).promise;
+    // Read in pieces, as pages need them - never the whole file at once. A
+    // 700 MB book read whole failed on a tablet ("Array buffer allocation
+    // failed"); this way only what is shown is read.
+    const first = new Uint8Array(await file.slice(0, RANGE_CHUNK).arrayBuffer());
+    pdf = await pdfjsLib.getDocument({ range: new FileRange(file, first), rangeChunkSize: RANGE_CHUNK,
+                                       disableAutoFetch: true, disableStream: true }).promise;
   } catch (err) {
+    $("msg").style.color = "";
     $("msg").textContent = "Could not open " + file.name + ": " + err;
     return;
   }
-  Object.assign(state, { pdf, bytes, bookName: file.name, fileSize: file.size, fileHandle: handle || null,
+  $("msg").style.color = "";
+  $("msg").textContent = "";
+  // the File itself, not its bytes: Save reads it again when it is pressed
+  Object.assign(state, { pdf, file, bookName: file.name, fileSize: file.size, fileHandle: handle || null,
                          drawnPage: null, pendingPage: null });
   $("hdr").textContent = file.name.replace(/\.pdf$/i, "");
   document.title = $("hdr").textContent + " - PDF Viewer";
@@ -1704,7 +1733,20 @@ async function exportPdf() {
   $("saveState").textContent = "Preparing the PDF…";
   try {
     const { PDFDocument, rgb, BlendMode, PDFString, LineCapStyle } = PDFLib;
-    const doc = await PDFDocument.load(state.bytes.slice(0));
+    // the whole file is needed here (pdf-lib): read now, let go after
+    let bytes;
+    try { bytes = await state.file.arrayBuffer(); }
+    catch (err) {
+      if (err && err.name === "RangeError") {
+        $("saveState").textContent = "This file is too big to save a copy on this device. "
+          + "Your notes are kept here - use Save notes, and Save as PDF on a computer.";
+        console.warn("PDF Viewer: no memory for the whole file -", err);
+        return;
+      }
+      throw err;
+    }
+    const doc = await PDFDocument.load(bytes);
+    bytes = null;
     const pages = doc.getPages();
     for (const a of notes.list) {
       const pg = pages[a.page - 1];
@@ -1757,6 +1799,12 @@ async function exportPdf() {
     $("saveState").textContent = "Saved: " + name;
   } catch (err) {
     if (err && err.name === "AbortError") { $("saveState").textContent = ""; return; }
+    if (err && err.name === "RangeError") {      // out of memory while building the copy
+      $("saveState").textContent = "This file is too big to save a copy on this device. "
+        + "Your notes are kept here - use Save notes, and Save as PDF on a computer.";
+      console.warn("PDF Viewer: no memory to build the copy -", err);
+      return;
+    }
     $("saveState").textContent = "Could not make the PDF: " + err;
   }
 }
