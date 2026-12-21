@@ -107,7 +107,7 @@ a.askai{display:inline-block;padding:8px 14px;border-radius:10px;border:1.5px so
     <div class="card" id="mcqbox"><div style="font-weight:700">سؤالين MCQ للتثبيت</div><div id="mcq"></div></div>
    </div>
    <div class="nav"><a class="askai" id="ask" target="_blank" rel="noopener">اسأل الـ AI عن الحالة دي</a>
-    <span class="kbd">مسافة = اظهر · 1/2/3 = قيّم نفسك · ← التالي</span>
+    <span class="kbd">مسافة = اظهر الإجابة اللي عليها الدور · 1/2/3 = قيّم نفسك · ← التالي (في أي وقت)</span>
     <button class="big" id="next" disabled>التالي ←</button></div>
   </div>
  </div>
@@ -181,9 +181,12 @@ function drawCase(){
   $('tname').textContent = c._t.ar;
   $('img').src = c.img; $('zimg').src = c.img;
   $('cap').textContent = 'مصدر الصورة بيظهر بعد التشخيص';
-  $('after').classList.add('hide'); $('next').disabled = true;
+  $('after').classList.add('hide'); $('next').disabled = false; r.done = false;
   $('ask').href = DATA.ask + c.ask;
-  $('qs').innerHTML = ''; r.k = 0; addQ(); }
+  $('qs').innerHTML = ''; c.questions.forEach((q, k) => { r.k = k; addQ(); }); r.k = 0;
+  const b = document.createElement('div'); b.className = 'row';
+  b.innerHTML = '<button class="ghost" id="showdx">اظهر التشخيص والـ MCQ</button>';
+  $('qs').appendChild(b); $('showdx').onclick = () => finishOral(); scrollTo(0,0); }
 
 function addQ(){
   const c = run.list[run.i], r = run.res[run.i], k = r.k, q = c.questions[k];
@@ -199,7 +202,6 @@ function addQ(){
   $('qs').appendChild(d);
   d.querySelector('.show').onclick = () => reveal(d);
   d.querySelectorAll('.rate button').forEach(b => b.onclick = () => rate(d, +b.dataset.v));
-  d.scrollIntoView({block: 'nearest', behavior: 'smooth'});
 }
 function reveal(d){ if (!d.querySelector('.ans').classList.contains('hide')) return;
   d.querySelectorAll('.ans,.src,.doubt,.rate').forEach(e => e.classList.remove('hide'));
@@ -207,12 +209,13 @@ function reveal(d){ if (!d.querySelector('.ans').classList.contains('hide')) ret
 function rate(d, v){
   const c = run.list[run.i], r = run.res[run.i], k = +d.id.slice(1);
   d.querySelectorAll('.rate button').forEach(b => b.classList.toggle('sel', +b.dataset.v === v));
-  const first = r.rates[k] === undefined; r.rates[k] = v;
-  if (!first) return;
-  r.k++; if (r.k < c.questions.length) addQ(); else finishOral();
+  r.rates[k] = v;
+  const nx = c.questions.findIndex((_, j) => r.rates[j] === undefined); r.k = nx < 0 ? k : nx;
+  if (nx < 0) finishOral();
 }
 function finishOral(){
   const c = run.list[run.i], r = run.res[run.i];
+  if (r.done) return; r.done = true; $('showdx').parentNode.classList.add('hide');
   $('dx').textContent = c.diagnosis || '';
   $('cap').textContent = 'Image: ' + (c.img_source || '');
   $('cdoubt').innerHTML = c.doubt ? `<div class="doubt"><b>مشكوك فيه:</b> <span class="ltr">${esc(c.doubt)}</span></div>` : '';
@@ -229,11 +232,10 @@ function finishOral(){
       if (xi === q.answer) x.classList.add('good'); else if (xi === i) x.classList.add('bad'); });
     box.querySelectorAll('.ans,.src,.doubt').forEach(e => e.classList.remove('hide'));
     r.mcq[+box.dataset.j] = i === q.answer;
-    if (r.mcq.filter(x => x !== undefined).length === m.length) $('next').disabled = false; }));
+    }));
   $('after').classList.remove('hide');
-  if (!m.length) $('next').disabled = false;
-  const sc = Math.min(...r.rates);
-  store[c.id] = { n: ((store[c.id]||{}).n || 0) + 1, last: sc }; save();
+  const rr = r.rates.filter(v => v !== undefined);
+  if (rr.length) { store[c.id] = { n: ((store[c.id]||{}).n || 0) + 1, last: Math.min(...rr) }; save(); }
   $('after').scrollIntoView({block: 'nearest', behavior: 'smooth'});
 }
 $('next').onclick = () => { if ($('next').disabled) return; run.i++; run.i < run.list.length ? drawCase() : end(); };
@@ -243,7 +245,7 @@ function end(){
   run.res.forEach(r => { r.rates.forEach(v => { o += v; on += 2; }); r.mcq.forEach(v => { m += v ? 1 : 0; mn++; }); });
   $('sOral').textContent = on ? Math.round(100*o/on) + '%' : '—';
   $('sMcq').textContent = mn ? m + ' / ' + mn : '—';
-  const bad = run.res.filter(r => Math.min(...r.rates) < 2 || r.mcq.includes(false));
+  const bad = run.res.filter(r => r.rates.some(v => v !== undefined && v < 2) || r.mcq.includes(false));
   $('mis').innerHTML = bad.length ? bad.map(r => `<details><summary class="ltr">${esc(r.c.diagnosis)} <span class="sub">(${esc(r.c._t.ar)})</span></summary>
      ${r.c.questions.map(q => `<div class="ltr" style="margin:6px 0"><b>${esc(q.q)}</b><br>${esc(q.a)}<div class="src">Source: ${esc(q.src)}</div></div>`).join('')}
      <a class="askai" target="_blank" rel="noopener" href="${esc(DATA.ask + r.c.ask)}">اسأل الـ AI</a></details>`).join('')
