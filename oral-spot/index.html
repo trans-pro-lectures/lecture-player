@@ -29,7 +29,6 @@ button.big{background:var(--acc);color:#fff;border:0;border-radius:12px;padding:
 button.big:disabled{opacity:.4;cursor:default}
 button.ghost{background:#fff;color:var(--acc);border:1.5px solid var(--acc);border-radius:10px;padding:8px 14px;font-size:15px;cursor:pointer}
 .case{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}
-@media(max-width:860px){.case{grid-template-columns:1fr}}
 .film{background:#111;border-radius:14px;overflow:hidden;position:sticky;top:8px;text-align:center}
 .film img{max-width:100%;max-height:78vh;display:block;margin:0 auto;cursor:zoom-in}
 .film .cap{color:#aaa;font-size:12px;padding:6px 10px;direction:ltr;text-align:left}
@@ -61,6 +60,8 @@ a.askai{display:inline-block;padding:8px 14px;border-radius:10px;border:1.5px so
 .hide{display:none!important}
 .ver{font-size:12px;color:var(--mute);text-align:center;margin-top:16px}
 .legend span{margin-inline-end:12px}
+@media(max-width:860px){.case{grid-template-columns:1fr}.film{position:static}.film img{max-height:62vh}
+  h1{font-size:19px}header.top{align-items:flex-start}}
 </style>
 </head>
 <body>
